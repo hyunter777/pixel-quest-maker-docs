@@ -20,7 +20,7 @@ Tune progression curves, combat percentages, enemy stats, encounter weights, and
 | `Enemies` | `Stats` | `HP` (`MaxHp`), `MP` (`MaxMp`), `ATK` (`Atk`), `DEF` (`Def`), `MAG` (`Mag`), `SPD` (`Spd`), `EXP` (`Exp`), `GOLD` (`Gold`) |
 | `Enemies` | `Skills`, `Drops`, `Immune To` | `SkillIds`, `Skill Chance %` (`SkillChancePercent`, default `30`), `Drops` (`DropDef.ItemId`, `DropDef.ChancePercent`), `Immune` (`StatusKind`) |
 | `Enemies` | `Elements and Evasion`, `Battle Script`, `Boss Phases` | Element rates, `Evade %`, `Runs Away %`, script rules, and phases (see [Elements and foe scripts](elements-and-scripts.md)) |
-| `Encounters` | `Encounter` | `EnemyIds` (1 to 4 enemies), `Can Flee` (`CanFlee`), `Win Flag` (`WinFlag`), `Backdrop` |
+| `Encounters` | `Encounter` | `EnemyIds` (1 to 4 enemies), `Can Flee` (`CanFlee`), `Win Flag` (`WinFlag`), `Backdrop`, `Music` |
 | `Maps` | `Map Settings` | `Steps between battles` (`StepsMin`, `StepsMax`, defaults `12`–`24`), `Only in tall grass` (`EncountersOnGrassOnly`), `Random battles` (`EncounterEntry.Weight`) |
 
 ## Playtesting presets for battle verification

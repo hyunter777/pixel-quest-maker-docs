@@ -1,6 +1,6 @@
 # Music and sounds
 
-Replace or add background music (`Audio/Bgm`) and sound effects (`Audio/Sfx`) in Ogg Vorbis format, configure per-map music tracks in Quest Studio, and follow the project's CC0 and self-made audio policy.
+Replace or add background music (`Audio/Bgm`) and sound effects (`Audio/Sfx`) in Ogg Vorbis format, pick the music of each map and each fight in Quest Studio, and follow the project's CC0 and self-made audio policy.
 
 ## Prerequisites
 
@@ -20,13 +20,15 @@ Replace or add background music (`Audio/Bgm`) and sound effects (`Audio/Sfx`) in
 | `QuestAudio.Jingle(key)` | Plays non-looping music clips (`victory`, `gameover`) while ducking background music |
 | `QuestAudio.MusicOverride` | Overrides automatic map/battle music selection (used by `EndingView`) |
 | `MapEntry.Music` | Per-map track dropdown on Quest Studio's `Maps` tab (`(from look)` picks automatically by `Look` and `Kind`) |
+| `EncounterDef.Music` | Per-fight track dropdown on the `Encounters` tab (`(battle or boss track)` plays `battle`, `boss`, or `boss_final` for a boss on a `Ruins` map) |
 
 ## Workflow
 
 1. Prepare replacement or new audio clips in `.ogg` format using only CC0-licensed or self-made audio.
 2. Drop music tracks into `Assets/PixelQuest/Audio/Bgm/` and sound effects into `Assets/PixelQuest/Audio/Sfx/`.
 3. Run `Tools/Pixel Quest Maker/Rebuild Art Set` so `QuestSceneBuilder` scans both folders and updates `QuestArtSet.Music` and `QuestArtSet.Sounds` by filename (`Id = file name without extension`).
-4. Open the `Maps` tab in Quest Studio and select a specific track from the `Music` dropdown (or leave `(from look)` selected).
+4. Open the `Maps` tab in Quest Studio and select a specific track from the `Music` dropdown (or leave `(from look)` selected). A fight can have its own track: use the `Music` dropdown on the `Encounters` tab.
+5. To replace a sound everywhere it plays, overwrite its file and keep the file name (`title.ogg`, `battle.ogg`, `confirm.ogg`).
 
 ## Figure
 
@@ -42,4 +44,5 @@ Verify the new track name appears in the `Music` dropdown on the `Maps` tab, and
 
 - [Options and controls](../saves/options.md)
 - [Maps](../studio/maps.md)
+- [Encounters](../studio/encounters.md)
 - [Replacing sprites](replacing-sprites.md)

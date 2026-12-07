@@ -1,6 +1,6 @@
 # Encounters
 
-Assemble 1-to-4 enemy battle groups on the `Encounters` tab of Quest Studio with a live `Lineup` stage preview, flee settings, win flags, and backdrop overrides.
+Assemble 1-to-4 enemy battle groups on the `Encounters` tab of Quest Studio with a live `Lineup` stage preview, flee settings, win flags, and backdrop and music overrides.
 
 ## Prerequisites
 
@@ -21,6 +21,7 @@ Assemble 1-to-4 enemy battle groups on the `Encounters` tab of Quest Studio with
 | `Can Flee` | `bool` (`CanFlee`) | Allows the `Flee` command and the `Smoke Ball`; automatically overridden to locked when any enemy has `IsBoss = true` |
 | `Win Flag` | `string` (`WinFlag`) | Story flag set automatically on victory in `BattleRules.Finish` (empty = none) |
 | `Backdrop` | `string` (`Backdrop`) | Optional battle backdrop key overriding the current map's look |
+| `Music` | `string` (`Music`) | The track this fight plays, from `Audio/Bgm`; `(battle or boss track)` = `battle`, `boss`, or `boss_final` for a boss on a `Ruins` map. A picked track also wins over music set by a dialogue's `Music` cue |
 | `Used In` | Read-only summary | Lists maps (`(random)`) and dialogues (`StartBattle`) referencing this encounter |
 
 ## Workflow
