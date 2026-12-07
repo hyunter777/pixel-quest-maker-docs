@@ -22,7 +22,7 @@ Pixel Quest Maker provides turn-based party combat, grid-based tile exploration,
 | Play testing | `PlayTestLauncher` | `▶ Play Test`, `▶ Battle Test`, and `Play Test Here` right-click cell launch |
 | EditMode tests | `Assets/PixelQuest/Tests/EditMode/` | 48 tests (`DataTests`, `OptionsTests`, `PlayTestTests`, `StudioTests`) via Unity Test Runner |
 | Saves and options | `SaveService`, `GameSettings` | 3 save slots (`slot1`..`slot3`) plus an `Auto` slot, retry after defeat, atomic JSON writes, 9 player options, keyboard and gamepad rebinding |
-| Art and audio | `QuestArtSet`, `QuestAudio` | 6 `MapLook` tile themes, 40 SFX clips, 13 BGM tracks using CC0 1.0 and self-made jingles |
+| Art and audio | `QuestArtSet`, `QuestAudio` | 6 `MapLook` tile themes, 40 SFX clips, 13 BGM tracks (CC0 1.0 works and 5 jingles) |
 
 ## Workflow
 

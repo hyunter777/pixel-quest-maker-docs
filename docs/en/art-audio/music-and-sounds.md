@@ -15,8 +15,9 @@ Replace or add background music (`Audio/Bgm`) and sound effects (`Audio/Sfx`) in
 
 | Policy / Symbol | Details |
 |---|---|
-| Audio licensing rule | Bundled audio uses only **CC0 1.0** works (OpenGameArt, SubspaceAudio / Juhani Junkala) and **self-made** code-synthesized jingles (`victory`, `gameover`, `level_up`, `inn_rest`, `quest_done`), documented in `Assets/PixelQuest/Audio/SOURCES.md` and `Assets/PixelQuest/Third-Party Notices.txt` |
+| Audio licensing rule | Bundled audio uses only **CC0 1.0** works (OpenGameArt, SubspaceAudio / Juhani Junkala) and 5 jingles created by the publisher (`victory`, `gameover`, `level_up`, `inn_rest`, `quest_done`), documented in `Assets/PixelQuest/Audio/SOURCES.md` and `Assets/PixelQuest/Third-Party Notices.txt` |
 | `QuestAudio.Sfx(key, volume, pitchJitter)` | Plays `Audio/Sfx/<key>.ogg` with a `40 ms` per-key cooldown across 8 pooled `AudioSource` voices scaled by `SoundVolume` (`0..10`) |
+| `QuestAudio.EffectLevel`, `QuestAudio.TuneLevel` | How loud effects (`0.4`) and the short tunes `level_up`, `inn_rest`, `quest_done` (`0.8`) are next to the music, `0` to `1` |
 | `QuestAudio.Jingle(key)` | Plays non-looping music clips (`victory`, `gameover`) while ducking background music |
 | `QuestAudio.MusicOverride` | Overrides automatic map/battle music selection (used by `EndingView`) |
 | `MapEntry.Music` | Per-map track dropdown on Quest Studio's `Maps` tab (`(from look)` picks automatically by `Look` and `Kind`) |
