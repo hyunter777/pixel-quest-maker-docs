@@ -36,7 +36,7 @@ Diagram of pure rule call returning `MoveResult`, `EffectOutcome`, and `BattleEv
 
 ## Check your result
 
-Run the 62 EditMode tests under `Assets/PixelQuest/Tests/EditMode/` in `Window > General > Test Runner` to verify rule determinism, invariant checks, save serialization, and Studio operations.
+Run the 65 EditMode tests under `Assets/PixelQuest/Tests/EditMode/` in `Window > General > Test Runner` to verify rule determinism, invariant checks, save serialization, and Studio operations.
 
 ## Related pages
 

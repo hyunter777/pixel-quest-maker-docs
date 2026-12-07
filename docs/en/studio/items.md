@@ -33,6 +33,7 @@ Author consumables, battle items, weapons, armor, accessories, and key items on 
 | `Return Home` (`ReturnHome`) | Used in the field: moves the party to the map's return point (see [Gimmicks and travel](../world/gimmicks-and-travel.md#return-point-and-the-return-stone)) |
 | `Ward Steps` (`WardSteps`) | Used in the field: no random battles for this many steps (`0` = not a ward) |
 | `Cures` | Statuses removed from the target |
+| `Custom action` (`CustomKey`, `CustomValue`, `CustomAmount`) | Your own code, run after the effects above (see [Custom skills, damage and menu rows](../extending/skills-damage-menu.md)) |
 
 | `Special Effects` field | `ItemDef` member | Behavior |
 |---|---|---|

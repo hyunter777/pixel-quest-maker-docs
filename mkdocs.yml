@@ -111,6 +111,7 @@ nav:
   - Custom effects and conditions: extending/custom-effects.md
   - Game events and custom cues: extending/events-and-cues.md
   - Custom save data and enemy AI: extending/save-data-and-battle-ai.md
+  - Custom skills, damage and menu rows: extending/skills-damage-menu.md
 - Reference:
   - Menu reference: reference/menus.md
   - Effect and condition reference: reference/effects-and-conditions.md

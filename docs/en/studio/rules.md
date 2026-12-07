@@ -19,6 +19,7 @@ Configure global new-game defaults, party and level progression limits, the expe
 | `Battle Tuning` | `FleeChancePercent`, `CritChancePercent`, `DefendDamagePercent`, `DamageVariancePercent` | Flee (`60%`), crit (`5%`), defend mitigation (`50%` damage taken), random spread (`10%` -> `90%..110%`) |
 | `Battle Depth` | `DefendMpPercent`, `PreemptivePercent`, `AmbushPercent`, `BurstPerAction`, `BurstPerHurt` | MP a defending hero recovers (percent of max MP, at least 1); chance a random battle opens with a preemptive strike or an ambush; burst gauge gained per action and per hurt (all default `0` = off; sample `10`, `8`, `6`, `8`, `60`) |
 | Ending card | `End flag` | Story flag checked by `StoryRules.IsGameCleared(db, state)` (for example `game_cleared`); stored as `Rules.EndFlag`. Empty: the game has no ending |
+| `Custom Code` | `Damage formula` (`DamageKey`), `Menu entries` (`MenuEntries`) | Your own damage formula and rows in the field menu; both empty in the standard game (see [Custom skills, damage and menu rows](../extending/skills-damage-menu.md)) |
 
 ## Workflow
 

@@ -28,6 +28,7 @@ Author physical, magic, heal, support, and revive skills on the `Skills` tab of 
 | `Use` -> `Element` | `SkillDef.Element` | `Physical` (`None` in code), `Fire`, `Ice`, `Thunder`, `Light`, or `Dark`; a `Physical`-kind skill left at `Physical` takes the weapon's element |
 | `Use` -> `Charge` | `SkillDef.Charge` | A big move: a foe spends one turn gathering power and uses it on its next turn; heroes use it at once |
 | `Use` -> `Cures` | `SkillDef.Cures` | One switch per status; the ones on are removed from each target |
+| `Use` -> `Custom action` | `SkillDef.CustomKey`, `CustomValue`, `CustomAmount` | Your own code, run after the effects above (see [Custom skills, damage and menu rows](../extending/skills-damage-menu.md)) |
 | `Used By` | Read-only summary | Lists every hero, job (`(job)`), and enemy that knows this skill |
 
 ## Workflow

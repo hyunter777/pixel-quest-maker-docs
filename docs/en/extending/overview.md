@@ -16,6 +16,9 @@ Use the sample game as your template and put your own C# on top. Every extension
 | React to a map, battle, quest, flag or save | `PqEvents` | [Game events and custom cues](events-and-cues.md) |
 | Keep your own values in the save | `GameState.SetCustom` | [Custom save data and enemy AI](save-data-and-battle-ai.md) |
 | Decide what an enemy does | `[PqBattleAI]` | [Custom save data and enemy AI](save-data-and-battle-ai.md) |
+| Give a skill or item an effect of its own | `[PqAction]` | [Custom skills, damage and menu rows](skills-damage-menu.md) |
+| Use your own damage formula | `[PqDamage]` | [Custom skills, damage and menu rows](skills-damage-menu.md#damage-formula) |
+| Put a row of your own in the field menu | `[PqCue]` and `Menu entries` | [Custom skills, damage and menu rows](skills-damage-menu.md#menu-rows) |
 | Show a screen your own way | A view class | [Replace a screen](#replace-a-screen) |
 
 Story numbers and switches need no code: see [Conditions and effects](../story/conditions-and-effects.md).
@@ -38,6 +41,10 @@ Story numbers and switches need no code: see [Conditions and effects](../story/c
 | `ExampleLightning` | `CustomCue` effect `Example: lightning` | White flashes, a sound and a screen shake; the dialogue waits |
 | `ExampleJournal` | `Custom` condition `Example: maps visited` | A component that remembers visited maps and beaten bosses in the save |
 | `ExampleCowardAI` | Enemy `AI`: `Example: coward` | The foe runs away below 40 percent HP |
+| `ExampleSteal` | Skill `Custom action`: `Example: steal` | Takes an item or gold from the foe; `Amount` is the chance in percent |
+| `ExampleSteal` | Item `Custom action`: `Example: purse of gold` | Gives `Amount` gold |
+| `ExampleSteal` | Rules `Damage formula`: `Example: defense in percent` | Defense cuts damage by a share instead of a fixed number |
+| `ExampleCrafting` | Rules `Menu entries`: `Example: crafting` | Three potions become a greater one |
 
 1. In Quest Studio open `Enemies`, select `Goblin Scout`, and set **AI** in the **Battle Script** card to `Example: coward`.
 2. Click `▶ Battle Test` and hurt a goblin without beating it. It runs away on its next turn.

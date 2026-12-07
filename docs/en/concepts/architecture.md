@@ -19,7 +19,7 @@ Pixel Quest Maker separates gameplay rules, Unity data assets, runtime gameplay 
 | `PixelQuest.Data.Editor` (`Data/Editor/`) | `Core`, `Data`, `Presentation`, `UnityEditor` | `QuestStudioWindow`, `NewEnemyWizard`, `NewSkillWizard`, `PlayTestLauncher`, `PlayTestSetup`, `SampleContentBuilder` |
 | `PixelQuest.Editor` (`Editor/`) | `Data`, `Presentation`, `UnityEditor`, `URP` | `QuestSceneBuilder`, `ArtImportRules` |
 | `PixelQuest.Examples` (`Examples/Extending/`) | `Core`, `Presentation` | Optional [code examples](../extending/overview.md#try-the-examples); safe to delete |
-| `Tests/EditMode` (`Assets/PixelQuest/Tests/EditMode/`) | `Core`, `Data`, `Presentation`, `Data.Editor`, `NUnit` | 62 Unity EditMode tests (`DataTests`, `ExtensionTests`, `GameStartTests`, `OptionsTests`, `PlayTestTests`, `StudioTests`) |
+| `Tests/EditMode` (`Assets/PixelQuest/Tests/EditMode/`) | `Core`, `Data`, `Presentation`, `Data.Editor`, `NUnit` | 65 Unity EditMode tests (`DataTests`, `ExtensionTests`, `GameStartTests`, `OptionsTests`, `PlayTestTests`, `StudioTests`) |
 
 ## Workflow
 

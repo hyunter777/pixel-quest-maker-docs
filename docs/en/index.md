@@ -14,7 +14,7 @@ Pixel Quest Maker separates static definitions (`GameDatabase`) from mutable sav
 2. Author or adjust entries across the 12 Quest Studio tabs (`Heroes`, `Jobs`, `Enemies`, `Skills`, `Items`, `Maps`, `NPCs`, `Dialogues`, `Shops`, `Encounters`, `Quests`, `Rules`).
 3. Click `Validate` to inspect errors and warnings in the `PROBLEMS` panel.
 4. Click `▶ Play Test` or `▶ Battle Test` to run the game immediately inside Unity.
-5. Run the 62 EditMode tests under `Assets/PixelQuest/Tests/EditMode/` in Unity's `Window > General > Test Runner` window.
+5. Run the 65 EditMode tests under `Assets/PixelQuest/Tests/EditMode/` in Unity's `Window > General > Test Runner` window.
 
 ## Entry point and key types
 

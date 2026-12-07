@@ -94,8 +94,11 @@ public static class MyCues
 
 The dialogue box hides while cues play and comes back for the page text.
 
+A cue can also open from the field menu, and can show a list in the game's own window: see [Menu rows](skills-damage-menu.md#menu-rows).
+
 ## Next steps
 
 - [Custom effects and conditions](custom-effects.md)
 - [Custom save data and enemy AI](save-data-and-battle-ai.md)
+- [Custom skills, damage and menu rows](skills-damage-menu.md)
 - [Conditions and effects](../story/conditions-and-effects.md)
