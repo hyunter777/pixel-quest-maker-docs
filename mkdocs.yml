@@ -1,0 +1,127 @@
+site_name: Pixel Quest Maker
+site_description: User guides and reference manual for Pixel Quest Maker.
+site_url: https://hyunter777.github.io/pixel-quest-maker-docs/
+repo_url: https://github.com/hyunter777/pixel-quest-maker-docs
+edit_uri: ''
+copyright: Copyright © FlyCat
+theme:
+  name: material
+  language: en
+  font: false
+  features:
+  - navigation.sections
+  - navigation.top
+  - navigation.footer
+  - search.suggest
+  - search.highlight
+  - content.code.copy
+  - content.tabs.link
+  palette:
+  - scheme: default
+    primary: blue grey
+    accent: cyan
+    toggle:
+      icon: material/weather-night
+      name: Switch to dark mode
+  - scheme: slate
+    primary: blue grey
+    accent: cyan
+    toggle:
+      icon: material/weather-sunny
+      name: Switch to light mode
+plugins:
+- search:
+    lang: en
+- i18n:
+    docs_structure: folder
+    languages:
+    - locale: en
+      name: English
+      default: true
+      build: true
+markdown_extensions:
+- admonition
+- attr_list
+- md_in_html
+- pymdownx.details
+- pymdownx.superfences
+- pymdownx.tabbed:
+    alternate_style: true
+- toc:
+    permalink: true
+nav:
+- Introduction:
+  - Welcome: index.md
+  - Feature overview: introduction/features.md
+  - Requirements: introduction/requirements.md
+- Getting started:
+  - Installation: getting-started/installation.md
+  - Sample game: getting-started/sample-game.md
+  - Start your own game: getting-started/new-game.md
+  - Five-minute tour: getting-started/five-minute-tour.md
+  - First quest in ten minutes: getting-started/first-quest.md
+- Core concepts:
+  - Architecture: concepts/architecture.md
+  - Definitions and state: concepts/definitions-and-state.md
+  - Rules and events: concepts/rules-and-events.md
+- Quest Studio:
+  - Overview: studio/index.md
+  - Heroes: studio/heroes.md
+  - Jobs: studio/jobs.md
+  - Enemies: studio/enemies.md
+  - Skills: studio/skills.md
+  - Items: studio/items.md
+  - Maps: studio/maps.md
+  - NPCs: studio/npcs.md
+  - Dialogues: studio/dialogues.md
+  - Shops: studio/shops.md
+  - Encounters: studio/encounters.md
+  - Quests: studio/quests.md
+  - Rules: studio/rules.md
+- World building:
+  - Map layout and looks: world/maps-and-looks.md
+  - Warps and locked doors: world/warps-and-doors.md
+  - Chests and events: world/chests-and-events.md
+  - Gimmicks and travel: world/gimmicks-and-travel.md
+  - Encounter tables: world/encounter-tables.md
+- Story and quests:
+  - Dialogue pages: story/dialogues.md
+  - Conditions and effects: story/conditions-and-effects.md
+  - Quest types: story/quests.md
+  - Story flags and ending: story/flags-and-ending.md
+- Battle:
+  - Turn order: battle/turn-order.md
+  - Skills and status effects: battle/skills-and-statuses.md
+  - Elements and foe scripts: battle/elements-and-scripts.md
+  - Bosses and fixed battles: battle/bosses-and-fixed-battles.md
+  - Balance tool: battle/balance-tool.md
+- Playtesting:
+  - Play Test: playtesting/play-test.md
+  - Play Test Here: playtesting/play-test-here.md
+  - Validate: playtesting/validate.md
+- Saves and options:
+  - Save slots: saves/save-slots.md
+  - Options and controls: saves/options.md
+- Art and audio:
+  - Replacing sprites: art-audio/replacing-sprites.md
+  - Tilesets per look: art-audio/tilesets-per-look.md
+  - Music and sounds: art-audio/music-and-sounds.md
+- Extending with code:
+  - Overview and examples: extending/overview.md
+  - Custom effects and conditions: extending/custom-effects.md
+  - Game events and custom cues: extending/events-and-cues.md
+  - Custom save data and enemy AI: extending/save-data-and-battle-ai.md
+- Reference:
+  - Menu reference: reference/menus.md
+  - Effect and condition reference: reference/effects-and-conditions.md
+  - FAQ: reference/faq.md
+  - Troubleshooting: reference/troubleshooting.md
+  - Changelog: reference/changelog.md
+validation:
+  links:
+    not_found: warn
+    unrecognized_links: warn
+    anchors: warn
+  nav:
+    not_found: warn
+    omitted_files: warn
