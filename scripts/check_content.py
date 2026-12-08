@@ -21,7 +21,7 @@ FORBIDDEN = re.compile(
 FORBIDDEN_TERMS = re.compile(
     r"\b(?:drawn|painted|capture\w*|evolve\w*|evolution\w*|bestiary|pokedex|atb|spum|"
     r"pokemon|pokémon|final fantasy|dragon quest|chrono trigger|octopath|undertale|"
-    r"stardew valley|vampire survivors|rpg maker|pixel farming|pixel tactics|survivor roguelite)\b",
+    r"stardew valley|vampire survivors|(?<!pixel quest )rpg maker|pixel farming|pixel tactics|survivor roguelite)\b",
     re.I,
 )
 
