@@ -4,12 +4,12 @@ Configure character jobs on the `Jobs` tab of Quest Studio to grant one-time sta
 
 ## Prerequisites
 
-- `QuestDatabaseAsset` open in `Tools/Pixel Quest Maker/Quest Studio`.
+- `QuestDatabaseAsset` open in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 - Skills and equipment items created if assigning `Skills` or `EquipTags`.
 
 ## Entry point and reference fields
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `PARTY & COMBAT` -> `Jobs`  
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `PARTY & COMBAT` -> `Jobs`  
 **Storage:** Inline `List<JobDef>` inside `QuestDatabaseAsset.Jobs`
 
 | Field | Type | Purpose |

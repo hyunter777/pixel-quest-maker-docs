@@ -4,12 +4,12 @@ Design tile maps on the `Maps` tab of Quest Studio using the grid editor, terrai
 
 ## Prerequisites
 
-- `QuestDatabaseAsset` open in `Tools/Pixel Quest Maker/Quest Studio`.
+- `QuestDatabaseAsset` open in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 - NPCs, encounters, items, and dialogues created for map placements.
 
 ## Entry point and reference controls
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `WORLD` -> `Maps`  
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `WORLD` -> `Maps`  
 **Storage:** Inline `List<MapEntry>` inside `QuestDatabaseAsset.Maps`
 
 | Card / Control | Fields / Tools | Purpose |

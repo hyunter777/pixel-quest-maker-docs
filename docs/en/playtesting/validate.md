@@ -4,7 +4,7 @@ Inspect content errors and warnings in Quest Studio's `PROBLEMS` panel using `Da
 
 ## Prerequisites
 
-- `QuestDatabaseAsset` open in `Tools/Pixel Quest Maker/Quest Studio`.
+- `QuestDatabaseAsset` open in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 
 ## Entry point and validation checks
 

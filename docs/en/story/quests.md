@@ -9,7 +9,7 @@ Implement enemy-defeat, item-collection, and NPC talk-to quests and quest chains
 
 ## Entry point and quest lifecycle
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `ADVENTURE` -> `Quests`  
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `ADVENTURE` -> `Quests`  
 **Core API:** `QuestDef`, `QuestGoal`, `QuestStatus`, `QuestProgress`, `QuestRules`
 
 | `QuestGoal` | `TargetId` | Progress Tracking | Ready Condition |

@@ -4,13 +4,13 @@ Author playable party members on the `Heroes` tab of Quest Studio, configuring t
 
 ## Prerequisites
 
-- `QuestDatabaseAsset` open in `Tools/Pixel Quest Maker/Quest Studio`.
+- `QuestDatabaseAsset` open in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 - Optional `JobDef` entries on the `Jobs` tab and `SkillAsset`/`ItemAsset` definitions.
 
 ## Entry point and reference fields
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `PARTY & COMBAT` -> `Heroes`  
-**Asset menu:** `Assets > Create > Pixel Quest Maker > Hero` (`HeroAsset`, stored in `Assets/PixelQuest/Content/Heroes/`)
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `PARTY & COMBAT` -> `Heroes`  
+**Asset menu:** `Assets > Create > Pixel Quest RPG Maker > Hero` (`HeroAsset`, stored in `Assets/PixelQuest/Content/Heroes/`)
 
 | Field | Type | Purpose |
 |---|---|---|

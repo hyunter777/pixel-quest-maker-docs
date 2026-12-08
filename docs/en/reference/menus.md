@@ -1,6 +1,6 @@
 # Menu reference
 
-Complete directory of Unity Editor menu items under `Tools/Pixel Quest Maker/`, asset creation menus, and in-game menus.
+Complete directory of Unity Editor menu items under `Tools/Pixel Quest RPG Maker/`, asset creation menus, and in-game menus.
 
 ## Prerequisites
 
@@ -8,26 +8,26 @@ Complete directory of Unity Editor menu items under `Tools/Pixel Quest Maker/`, 
 
 ## Unity Editor menus
 
-**Menu root:** `Tools/Pixel Quest Maker/`
+**Menu root:** `Tools/Pixel Quest RPG Maker/`
 
 | Menu Path | Script / Method | Action |
 |---|---|---|
-| `Tools/Pixel Quest Maker/Quest Studio` | `QuestStudioWindow.Open` | Opens the 12-tab Quest Studio authoring window |
-| `Tools/Pixel Quest Maker/New Game...` | `NewGameWindow.ShowWindow` | Makes your own game in `Assets/<name>/` with a starting town and copies of the sample heroes, enemies, skills and items, and points the Quest scene at it |
-| `Tools/Pixel Quest Maker/Rebuild Sample Content` | `SampleContentBuilder.RebuildSampleContent` | Regenerates sample heroes, enemies, skills, items, and `QuestDatabase.asset` in place |
-| `Tools/Pixel Quest Maker/Rebuild Art Set` | `QuestSceneBuilder.BuildArtSet` | Rebuilds `Assets/PixelQuest/Art/QuestArtSet.asset` from `Art/` and `Audio/` |
-| `Tools/Pixel Quest Maker/Rebuild Scene` | `QuestSceneBuilder.BuildScene` | Calls `BuildArtSet` and rebuilds `Assets/PixelQuest/Scenes/Quest.unity`, keeping the game it plays |
+| `Tools/Pixel Quest RPG Maker/Quest Studio` | `QuestStudioWindow.Open` | Opens the 12-tab Quest Studio authoring window |
+| `Tools/Pixel Quest RPG Maker/New Game...` | `NewGameWindow.ShowWindow` | Makes your own game in `Assets/<name>/` with a starting town and copies of the sample heroes, enemies, skills and items, and points the Quest scene at it |
+| `Tools/Pixel Quest RPG Maker/Rebuild Sample Content` | `SampleContentBuilder.RebuildSampleContent` | Regenerates sample heroes, enemies, skills, items, and `QuestDatabase.asset` in place |
+| `Tools/Pixel Quest RPG Maker/Rebuild Art Set` | `QuestSceneBuilder.BuildArtSet` | Rebuilds `Assets/PixelQuest/Art/QuestArtSet.asset` from `Art/` and `Audio/` |
+| `Tools/Pixel Quest RPG Maker/Rebuild Scene` | `QuestSceneBuilder.BuildScene` | Calls `BuildArtSet` and rebuilds `Assets/PixelQuest/Scenes/Quest.unity`, keeping the game it plays |
 
 ## Asset creation menus (`CreateAssetMenu`)
 
 | Menu Path | Class | Default Filename |
 |---|---|---|
-| `Assets > Create > Pixel Quest Maker > Quest Database` | `QuestDatabaseAsset` | `QuestDatabase` |
-| `Assets > Create > Pixel Quest Maker > Hero` | `HeroAsset` | `New Hero` |
-| `Assets > Create > Pixel Quest Maker > Enemy` | `EnemyAsset` | `New Enemy` |
-| `Assets > Create > Pixel Quest Maker > Skill` | `SkillAsset` | `New Skill` |
-| `Assets > Create > Pixel Quest Maker > Item` | `ItemAsset` | `New Item` |
-| `Assets > Create > Pixel Quest Maker > Art Set` | `QuestArtSet` | `QuestArtSet` |
+| `Assets > Create > Pixel Quest RPG Maker > Quest Database` | `QuestDatabaseAsset` | `QuestDatabase` |
+| `Assets > Create > Pixel Quest RPG Maker > Hero` | `HeroAsset` | `New Hero` |
+| `Assets > Create > Pixel Quest RPG Maker > Enemy` | `EnemyAsset` | `New Enemy` |
+| `Assets > Create > Pixel Quest RPG Maker > Skill` | `SkillAsset` | `New Skill` |
+| `Assets > Create > Pixel Quest RPG Maker > Item` | `ItemAsset` | `New Item` |
+| `Assets > Create > Pixel Quest RPG Maker > Art Set` | `QuestArtSet` | `QuestArtSet` |
 
 ## In-game runtime menus
 
@@ -52,19 +52,19 @@ Complete directory of Unity Editor menu items under `Tools/Pixel Quest Maker/`, 
 
 ## Workflow
 
-1. Use `Tools/Pixel Quest Maker/Quest Studio` for daily authoring and Play Test launches.
-2. Run `Tools/Pixel Quest Maker/Rebuild Art Set` after replacing PNGs or OGG audio files.
-3. Run `Tools/Pixel Quest Maker/Rebuild Scene` when restoring or regenerating `Quest.unity`.
+1. Use `Tools/Pixel Quest RPG Maker/Quest Studio` for daily authoring and Play Test launches.
+2. Run `Tools/Pixel Quest RPG Maker/Rebuild Art Set` after replacing PNGs or OGG audio files.
+3. Run `Tools/Pixel Quest RPG Maker/Rebuild Scene` when restoring or regenerating `Quest.unity`.
 
 ## Figure
 
-![Expanded Tools/Pixel Quest Maker/ menu and Create > Pixel Quest Maker asset menu.](../../assets/ref-menus.png)
+![Expanded Tools/Pixel Quest RPG Maker/ menu and Create > Pixel Quest RPG Maker asset menu.](../../assets/ref-menus.png)
 
-Expanded `Tools/Pixel Quest Maker/` menu and `Create > Pixel Quest Maker` asset menu.
+Expanded `Tools/Pixel Quest RPG Maker/` menu and `Create > Pixel Quest RPG Maker` asset menu.
 
 ## Check your result
 
-Verify all five commands under `Tools/Pixel Quest Maker/` appear in the Unity top menu bar with zero missing-menu warnings.
+Verify all five commands under `Tools/Pixel Quest RPG Maker/` appear in the Unity top menu bar with zero missing-menu warnings.
 
 ## Related pages
 

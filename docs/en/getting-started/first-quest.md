@@ -4,12 +4,12 @@ Create a new enemy, skill, quest, and dialogue rule in Quest Studio without writ
 
 ## Prerequisites
 
-- `QuestDatabase.asset` open in `Tools/Pixel Quest Maker/Quest Studio`.
+- `QuestDatabase.asset` open in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 - An optional PNG sprite for the new enemy (or an existing sprite asset).
 
 ## Entry point and wizard fields
 
-**Menu path:** `Tools/Pixel Quest Maker/Quest Studio`  
+**Menu path:** `Tools/Pixel Quest RPG Maker/Quest Studio`  
 **Wizards:** `+ New Enemy` (`NewEnemyWizard`) and `+ New Skill` (`NewSkillWizard`)
 
 | Wizard / Tab | Key Fields | Purpose |

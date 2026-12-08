@@ -1,16 +1,16 @@
 # Welcome
 
-Pixel Quest Maker is a turn-based party RPG toolkit for Unity. Build maps, parties, jobs, skills, items, enemies, foe battle scripts, encounters, dungeon gimmicks, dialogues with event cues, shops, and quests in Quest Studio without editing runtime code.
+Pixel Quest RPG Maker is a turn-based party RPG toolkit for Unity. Build maps, parties, jobs, skills, items, enemies, foe battle scripts, encounters, dungeon gimmicks, dialogues with event cues, shops, and quests in Quest Studio without editing runtime code.
 
 This manual covers designers authoring game data in Quest Studio, developers extending or verifying rules with the included EditMode tests, and artists replacing sprites, tilesets, and audio. Start with the included sample adventure (7 maps, 6 boss fights, 17 quests) or inspect the core assembly boundaries before creating your own database.
 
 ## Product purpose
 
-Pixel Quest Maker separates static definitions (`GameDatabase`) from mutable save state (`GameState`) and visual presentation (`ViewContracts`). Content changes made in Quest Studio update the database without mixing UI code into gameplay rules.
+Pixel Quest RPG Maker separates static definitions (`GameDatabase`) from mutable save state (`GameState`) and visual presentation (`ViewContracts`). Content changes made in Quest Studio update the database without mixing UI code into gameplay rules.
 
 ## Core authoring loop
 
-1. Open `Tools/Pixel Quest Maker/Quest Studio` to load `Assets/PixelQuest/Content/QuestDatabase.asset`.
+1. Open `Tools/Pixel Quest RPG Maker/Quest Studio` to load `Assets/PixelQuest/Content/QuestDatabase.asset`.
 2. Author or adjust entries across the 12 Quest Studio tabs (`Heroes`, `Jobs`, `Enemies`, `Skills`, `Items`, `Maps`, `NPCs`, `Dialogues`, `Shops`, `Encounters`, `Quests`, `Rules`).
 3. Click `Validate` to inspect errors and warnings in the `PROBLEMS` panel.
 4. Click `▶ Play Test` or `▶ Battle Test` to run the game immediately inside Unity.
@@ -18,7 +18,7 @@ Pixel Quest Maker separates static definitions (`GameDatabase`) from mutable sav
 
 ## Entry point and key types
 
-**Menu path:** `Tools/Pixel Quest Maker/Quest Studio`
+**Menu path:** `Tools/Pixel Quest RPG Maker/Quest Studio`
 
 | Symbol / Asset | Role |
 |---|---|

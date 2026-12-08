@@ -10,7 +10,7 @@ Customize tile sets, 47-tile auto-tile blob sheets, 16-tile building sheets, ove
 ## Entry point and LookArt layout
 
 **Asset:** `Assets/PixelQuest/Art/QuestArtSet.asset` (`QuestArtSet`, `QuestArtSet.LookArt`)  
-**Rebuild menu:** `Tools/Pixel Quest Maker/Rebuild Art Set` (`QuestSceneBuilder.BuildArtSet`)
+**Rebuild menu:** `Tools/Pixel Quest RPG Maker/Rebuild Art Set` (`QuestSceneBuilder.BuildArtSet`)
 
 | Look (`MapLook`) | Mode | Primary Sheets & Overlays |
 |---|---|---|
@@ -24,9 +24,9 @@ Customize tile sets, 47-tile auto-tile blob sheets, 16-tile building sheets, ove
 ## Workflow
 
 1. Place replacement 32 px blob sheets (`8x6` grids of 47 reduced-mask tiles), 16-tile building sheets (`N=1 E=2 S=4 W=8`), and prop PNGs inside `Assets/PixelQuest/Art/Tiles/<Look>/` or `Assets/PixelQuest/Art/Props/<Look>/`.
-2. Run `Tools/Pixel Quest Maker/Rebuild Art Set` to populate `QuestArtSet.asset` (`BuildLooks` in `QuestSceneBuilder.cs`).
+2. Run `Tools/Pixel Quest RPG Maker/Rebuild Art Set` to populate `QuestArtSet.asset` (`BuildLooks` in `QuestSceneBuilder.cs`).
 3. To map additional prop letters (`a`..`z`), inspect `QuestArtSet.LookArt.Props` (`Letters`, `Sprite`, `Shadow`, `Variants`) or update `QuestSceneBuilder.BuildLooks`.
-4. Run `Tools/Pixel Quest Maker/Rebuild Scene` if creating a fresh `Quest.unity` scene wired to `QuestArtSet.asset`.
+4. Run `Tools/Pixel Quest RPG Maker/Rebuild Scene` if creating a fresh `Quest.unity` scene wired to `QuestArtSet.asset`.
 
 ## Figure
 

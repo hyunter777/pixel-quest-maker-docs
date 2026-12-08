@@ -4,11 +4,11 @@ Build linear and branching conversations out of `DialogueDef` node graphs, speak
 
 ## Prerequisites
 
-- NPCs and dialogues open in `Tools/Pixel Quest Maker/Quest Studio`.
+- NPCs and dialogues open in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 
 ## Entry point and dialogue classes
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `WORLD` -> `Dialogues` / `NPCs`  
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `WORLD` -> `Dialogues` / `NPCs`  
 **Core types:** `DialogueDef`, `DialogueNode`, `DialogueChoice`, `NpcDialogueRule`, `StoryRules.DialogueFor`, `DialogueSession`
 
 | Member | Type | Role |

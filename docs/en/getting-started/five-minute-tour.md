@@ -9,7 +9,7 @@ Open Quest Studio, inspect the core tabs, launch Play Test, and walk through the
 
 ## Entry point and default controls
 
-**Menu path:** `Tools/Pixel Quest Maker/Quest Studio`  
+**Menu path:** `Tools/Pixel Quest RPG Maker/Quest Studio`  
 **Launch button:** `▶ Play Test` (Studio topbar)
 
 | Action | Keyboard Default | Gamepad Default | Fixed Secondary |
@@ -24,7 +24,7 @@ Open Quest Studio, inspect the core tabs, launch Play Test, and walk through the
 
 ## Workflow
 
-1. Open `Tools/Pixel Quest Maker/Quest Studio` and verify the topbar object field shows `QuestDatabase` and the status badge displays `Valid`.
+1. Open `Tools/Pixel Quest RPG Maker/Quest Studio` and verify the topbar object field shows `QuestDatabase` and the status badge displays `Valid`.
 2. Click `Heroes` under `PARTY & COMBAT` to inspect `knight`, `mage`, `ranger`, and `cleric`.
 3. Click `Maps` under `WORLD` and select `brookvale` to view the town grid, warp `(27, 8)` to `old_mine`, and warp `(14, 15)` to `whisperwood`.
 4. Click `Rules` under `SYSTEM` to check `Start Map` (Brookvale), `Start X` (`14`), `Start Y` (`9`), and `Start Party` (Rowan, Orin).

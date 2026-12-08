@@ -4,12 +4,12 @@ Author non-player characters on the `NPCs` tab of Quest Studio, assigning their 
 
 ## Prerequisites
 
-- `QuestDatabaseAsset` open in `Tools/Pixel Quest Maker/Quest Studio`.
+- `QuestDatabaseAsset` open in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 - Dialogues authored on the `Dialogues` tab (or created inline from the NPC card).
 
 ## Entry point and reference fields
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `WORLD` -> `NPCs`  
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `WORLD` -> `NPCs`  
 **Storage:** Inline `List<NpcEntry>` inside `QuestDatabaseAsset.Npcs`
 
 | Card / Field | Type | Purpose |

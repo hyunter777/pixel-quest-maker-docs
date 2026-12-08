@@ -4,11 +4,11 @@ Define walkable terrain, obstacles, props, visual themes, and dimensions on each
 
 ## Prerequisites
 
-- A `QuestDatabaseAsset` open on the `Maps` tab in `Tools/Pixel Quest Maker/Quest Studio`.
+- A `QuestDatabaseAsset` open on the `Maps` tab in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 
 ## Entry point and cell legend
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `WORLD` -> `Maps`  
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `WORLD` -> `Maps`  
 **Core types:** `MapDef`, `MapKind`, `CellKind`, `WorldRules.CellAt` (`MapEntry.Look` uses `MapLook` in `PixelQuest.Data`)
 
 | Character | `CellKind` | Walkable | Visual / Rule Meaning |

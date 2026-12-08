@@ -9,7 +9,7 @@ Place one-time treasure chests and mimics (`ChestDef`), step, confirm, and arriv
 
 ## Entry point and placement fields
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `WORLD` -> `Maps` -> `Place` (`Chest`, `Event`, `Npc`)  
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `WORLD` -> `Maps` -> `Place` (`Chest`, `Event`, `Npc`)  
 **Core types:** `ChestDef`, `MapEventDef`, `NpcPlacement`, `WorldRules.Step`, `WorldRules.Interact`, `InteractResult`, `InteractKind`
 
 | Placement | Key Fields | Flag & Rule Behavior |

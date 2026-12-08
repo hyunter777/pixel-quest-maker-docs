@@ -5,7 +5,7 @@ Replace or add background music (`Audio/Bgm`) and sound effects (`Audio/Sfx`) in
 ## Prerequisites
 
 - Audio files in `.ogg` (Ogg Vorbis, 44.1 kHz) format.
-- `Assets/PixelQuest/Art/QuestArtSet.asset` and `Tools/Pixel Quest Maker/Rebuild Art Set`.
+- `Assets/PixelQuest/Art/QuestArtSet.asset` and `Tools/Pixel Quest RPG Maker/Rebuild Art Set`.
 
 ## Entry point and audio policy
 
@@ -27,7 +27,7 @@ Replace or add background music (`Audio/Bgm`) and sound effects (`Audio/Sfx`) in
 
 1. Prepare replacement or new audio clips in `.ogg` format using only CC0-licensed or self-made audio.
 2. Drop music tracks into `Assets/PixelQuest/Audio/Bgm/` and sound effects into `Assets/PixelQuest/Audio/Sfx/`.
-3. Run `Tools/Pixel Quest Maker/Rebuild Art Set` so `QuestSceneBuilder` scans both folders and updates `QuestArtSet.Music` and `QuestArtSet.Sounds` by filename (`Id = file name without extension`).
+3. Run `Tools/Pixel Quest RPG Maker/Rebuild Art Set` so `QuestSceneBuilder` scans both folders and updates `QuestArtSet.Music` and `QuestArtSet.Sounds` by filename (`Id = file name without extension`).
 4. Open the `Maps` tab in Quest Studio and select a specific track from the `Music` dropdown (or leave `(from look)` selected). A fight can have its own track: use the `Music` dropdown on the `Encounters` tab.
 5. To replace a sound everywhere it plays, overwrite its file and keep the file name (`title.ogg`, `battle.ogg`, `confirm.ogg`).
 

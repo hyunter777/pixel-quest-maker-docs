@@ -4,12 +4,12 @@ Define defeat, item-collection, and talk-to quests on the `Quests` tab of Quest 
 
 ## Prerequisites
 
-- `QuestDatabaseAsset` open in `Tools/Pixel Quest Maker/Quest Studio`.
+- `QuestDatabaseAsset` open in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 - Target enemies, items, or NPCs already defined for `TargetId`.
 
 ## Entry point and reference fields
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `ADVENTURE` -> `Quests`  
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `ADVENTURE` -> `Quests`  
 **Storage:** Inline `List<QuestDef>` inside `QuestDatabaseAsset.Quests`
 
 | Field | Type | Purpose |

@@ -4,12 +4,12 @@ Build dungeon gimmicks (levers and doors, key doors, secret passages, traps, and
 
 ## Prerequisites
 
-- Maps authored on the `Maps` tab in `Tools/Pixel Quest Maker/Quest Studio`.
+- Maps authored on the `Maps` tab in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 - Familiarity with [Chests and events](chests-and-events.md).
 
 ## Entry point and gimmick types
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `WORLD` -> `Maps` -> `Place` (`Gate`, `Trap`, `Chest`, `Event`), the `Gimmicks` layer toggle, and the `Return and Travel` card  
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `WORLD` -> `Maps` -> `Place` (`Gate`, `Trap`, `Chest`, `Event`), the `Gimmicks` layer toggle, and the `Return and Travel` card  
 **Core types:** `GateDef`, `GateKind`, `TrapDef`, `ChestDef.EncounterId`, `MapDef.ReturnMap`, `MapDef.TravelPoint`, `WorldRules.RegionLayout`, `WorldRules.TravelDestinations`
 
 | Gimmick | Placement and fields | Behavior |

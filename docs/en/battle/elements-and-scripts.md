@@ -4,7 +4,7 @@ Give skills, items, and foes an element, set weak points and resistances, make p
 
 ## Prerequisites
 
-- Skills, items, and enemies created in `Tools/Pixel Quest Maker/Quest Studio`.
+- Skills, items, and enemies created in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 - Overview of [Turn order](turn-order.md).
 
 ## Entry point and element rates

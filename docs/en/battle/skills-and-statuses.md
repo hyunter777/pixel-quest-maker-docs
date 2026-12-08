@@ -8,7 +8,7 @@ Configure skill formulas (`SkillKind`), target scopes (`TargetKind`), and the te
 
 ## Entry point and skill/status definitions
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `PARTY & COMBAT` -> `Skills`  
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `PARTY & COMBAT` -> `Skills`  
 **Core types:** `SkillDef`, `SkillKind`, `TargetKind`, `StatusKind`, `StatusApply`, `EnemyDef.Immune`, `ItemDef.Immune`
 
 | `SkillKind` | Formula / Behavior |

@@ -4,12 +4,12 @@ Tune progression curves, combat percentages, enemy stats, encounter weights, and
 
 ## Prerequisites
 
-- `Assets/PixelQuest/Content/QuestDatabase.asset` open in `Tools/Pixel Quest Maker/Quest Studio`.
+- `Assets/PixelQuest/Content/QuestDatabase.asset` open in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 - Zero `ProblemSeverity.Error` entries in the `PROBLEMS` panel.
 
 ## Entry point and studio tuning controls
 
-**Studio window:** `Tools/Pixel Quest Maker/Quest Studio`  
+**Studio window:** `Tools/Pixel Quest RPG Maker/Quest Studio`  
 **Core definitions:** `RulesDef`, `EnemyDef`, `EncounterDef`, `MapDef`, `PlayTestSetup`
 
 | Studio Tab | Card / Section | Tunable Fields (Defaults in `RulesDef`) |

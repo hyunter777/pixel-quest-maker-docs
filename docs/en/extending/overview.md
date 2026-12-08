@@ -75,7 +75,7 @@ public class LogHud : HudView
 ```
 
 !!! warning
-    **Tools > Pixel Quest Maker > Rebuild Scene** makes `Quest.unity` from scratch, so components you put there and swapped views are gone. Keep them in a prefab of your own so they are quick to put back.
+    **Tools > Pixel Quest RPG Maker > Rebuild Scene** makes `Quest.unity` from scratch, so components you put there and swapped views are gone. Keep them in a prefab of your own so they are quick to put back.
 
 ## Check your result
 

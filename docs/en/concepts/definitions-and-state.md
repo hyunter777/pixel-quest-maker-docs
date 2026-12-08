@@ -1,6 +1,6 @@
 # Definitions and state
 
-Pixel Quest Maker divides runtime data into read-only `GameDatabase` definitions and a single serializable `GameState` object that references definitions solely by string ID.
+Pixel Quest RPG Maker divides runtime data into read-only `GameDatabase` definitions and a single serializable `GameState` object that references definitions solely by string ID.
 
 ## Prerequisites
 

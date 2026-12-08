@@ -1,6 +1,6 @@
 # Feature overview
 
-Pixel Quest Maker provides turn-based party combat, grid-based tile exploration, branching dialogue, a visual Quest Studio window, and EditMode verification tests for single-player 2D RPGs in Unity.
+Pixel Quest RPG Maker provides turn-based party combat, grid-based tile exploration, branching dialogue, a visual Quest Studio window, and EditMode verification tests for single-player 2D RPGs in Unity.
 
 ## Prerequisites
 
@@ -9,7 +9,7 @@ Pixel Quest Maker provides turn-based party combat, grid-based tile exploration,
 
 ## Entry point and systems
 
-**Menu path:** `Tools/Pixel Quest Maker/Quest Studio`
+**Menu path:** `Tools/Pixel Quest RPG Maker/Quest Studio`
 
 | System | Entry / Class | Capabilities |
 |---|---|---|
@@ -26,7 +26,7 @@ Pixel Quest Maker provides turn-based party combat, grid-based tile exploration,
 
 ## Workflow
 
-1. Open `Tools/Pixel Quest Maker/Quest Studio` to browse the 12 authoring tabs organized into `PARTY & COMBAT`, `WORLD`, `ADVENTURE`, and `SYSTEM`.
+1. Open `Tools/Pixel Quest RPG Maker/Quest Studio` to browse the 12 authoring tabs organized into `PARTY & COMBAT`, `WORLD`, `ADVENTURE`, and `SYSTEM`.
 2. Inspect `Heroes`, `Jobs`, `Skills`, `Items`, `Enemies`, and `Encounters` to see how combat statistics and visuals connect.
 3. Inspect `Maps`, `NPCs`, `Dialogues`, `Shops`, `Quests`, and `Rules` to trace the 7-map sample adventure.
 4. Click `▶ Play Test` in the Studio topbar to test the full flow inside `Assets/PixelQuest/Scenes/Quest.unity`.
@@ -40,7 +40,7 @@ Diagram of Core rules, Quest Studio authoring, Play Test, and EditMode tests.
 
 ## Check your result
 
-Run `Tools/Pixel Quest Maker/Quest Studio`, click `Validate`, and confirm the status badge displays `Valid`. Measured on RTX 4080 SUPER at 1920x1080: average 161 fps with 165 Hz vsync.
+Run `Tools/Pixel Quest RPG Maker/Quest Studio`, click `Validate`, and confirm the status badge displays `Valid`. Measured on RTX 4080 SUPER at 1920x1080: average 161 fps with 165 Hz vsync.
 
 ## Related pages
 

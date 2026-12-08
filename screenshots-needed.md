@@ -7,7 +7,7 @@ All 50 image slots are listed below. Each asset lives under `docs/assets/<asset-
 | `game-overview` | ready | `index.md` | Split view of Quest Studio next to an active sample battle in Play Mode |
 | `feature-map` | ready | `introduction/features.md` | Diagram of Core rules, Quest Studio authoring, Play Test, and Balance CLI |
 | `project-requirements` | ready | `introduction/requirements.md` | Unity Package Manager showing URP 2D, Input System, and Test Framework |
-| `package-manager` | ready | `getting-started/installation.md` | Project window showing `Assets/PixelQuest/` folders and `Tools/Pixel Quest Maker/` menu |
+| `package-manager` | ready | `getting-started/installation.md` | Project window showing `Assets/PixelQuest/` folders and `Tools/Pixel Quest RPG Maker/` menu |
 | `sample-game` | ready | `getting-started/sample-game.md` | Collage of Brookvale village, Whisperwood, Sandmere, Frost Cavern, and Hollow Ruins |
 | `five-minute-tour` | ready | `getting-started/five-minute-tour.md` | Title screen with New Game, Continue, Load, Options, and Quit over pixel backdrop |
 | `first-quest-wizard` | ready | `getting-started/first-quest.md` | New Enemy and New Skill wizard windows side by side |
@@ -49,8 +49,8 @@ All 50 image slots are listed below. Each asset lives under `docs/assets/<asset-
 | `art-sprites` | ready | `art-audio/replacing-sprites.md` | Sprite sheet layout diagram showing 4x5 walk sheet (`_walk.png`) and 7-pose battle sheet (`_battle.png`) |
 | `art-tilesets` | ready | `art-audio/tilesets-per-look.md` | Inspector view of `QuestArtSet` showing `LookArt` fields and 47-tile blob sheet |
 | `art-audio` | ready | `art-audio/music-and-sounds.md` | Project view of `Assets/PixelQuest/Audio/Bgm`, `Audio/Sfx`, and `SOURCES.md` |
-| `ref-menus` | ready | `reference/menus.md` | Expanded `Tools/Pixel Quest Maker/` menu and `Create > Pixel Quest Maker` asset menu |
+| `ref-menus` | ready | `reference/menus.md` | Expanded `Tools/Pixel Quest RPG Maker/` menu and `Create > Pixel Quest RPG Maker` asset menu |
 | `ref-effects` | ready | `reference/effects-and-conditions.md` | Diagram mapping `ConditionKind` and `EffectKind` to their `Arg`, `Amount`, `Status`, and `Warp` fields |
 | `ref-faq` | ready | `reference/faq.md` | Diagram of project-owned `Content/` and headless `tools/CoreTests` workflow |
 | `ref-troubleshooting` | ready | `reference/troubleshooting.md` | Sample validation error in `PROBLEMS` panel paired with the fix in Quest Studio |
-| `ref-changelog` | ready | `reference/changelog.md` | Overview collage of Pixel Quest Maker 1.0.0 features |
+| `ref-changelog` | ready | `reference/changelog.md` | Overview collage of Pixel Quest RPG Maker 1.0.0 features |

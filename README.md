@@ -1,8 +1,8 @@
-# Pixel Quest Maker documentation
+# Pixel Quest RPG Maker documentation
 
 [Read the manual](https://hyunter777.github.io/pixel-quest-maker-docs/)
 
-English user guides and reference pages for Pixel Quest Maker.
+English user guides and reference pages for Pixel Quest RPG Maker.
 
 ## Build
 

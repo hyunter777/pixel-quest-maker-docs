@@ -1,6 +1,6 @@
 # Architecture
 
-Pixel Quest Maker separates gameplay rules, Unity data assets, runtime gameplay flow, visual views, and editor tools into five assemblies so rule verification runs without UnityEngine.
+Pixel Quest RPG Maker separates gameplay rules, Unity data assets, runtime gameplay flow, visual views, and editor tools into five assemblies so rule verification runs without UnityEngine.
 
 ## Prerequisites
 

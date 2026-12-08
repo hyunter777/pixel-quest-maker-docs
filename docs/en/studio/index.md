@@ -9,7 +9,7 @@ Quest Studio (`QuestStudioWindow`) is the central UI Toolkit editor window for b
 
 ## Opening Quest Studio and window controls
 
-**Menu path:** `Tools/Pixel Quest Maker/Quest Studio` (also opens automatically on double-clicking a `HeroAsset`, `EnemyAsset`, `SkillAsset`, `ItemAsset`, or `QuestDatabaseAsset` via `[OnOpenAsset]`).
+**Menu path:** `Tools/Pixel Quest RPG Maker/Quest Studio` (also opens automatically on double-clicking a `HeroAsset`, `EnemyAsset`, `SkillAsset`, `ItemAsset`, or `QuestDatabaseAsset` via `[OnOpenAsset]`).
 
 | Area | Controls / Labels | Function |
 |---|---|---|
@@ -24,7 +24,7 @@ Quest Studio (`QuestStudioWindow`) is the central UI Toolkit editor window for b
 
 ## Workflow
 
-1. Open `Tools/Pixel Quest Maker/Quest Studio`.
+1. Open `Tools/Pixel Quest RPG Maker/Quest Studio`.
 2. Confirm the topbar field references `Assets/PixelQuest/Content/QuestDatabase.asset`.
 3. Select any category in the left sidebar; each tab displays its live item count badge.
 4. Use the search field to filter entries, edit fields in the detail pane (`Undo`/`Redo` are recorded automatically), and click `Validate` (or wait `0.25` seconds for auto-validation).

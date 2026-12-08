@@ -4,13 +4,13 @@ Author enemies and bosses on the `Enemies` tab of Quest Studio with an animated 
 
 ## Prerequisites
 
-- `QuestDatabaseAsset` open in `Tools/Pixel Quest Maker/Quest Studio`.
+- `QuestDatabaseAsset` open in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 - A portrait `Sprite` (`Art/Units/<id>.png`) and optional 7-pose battle sheet (`Art/Battle/<id>_battle.png`).
 
 ## Entry point and reference fields
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `PARTY & COMBAT` -> `Enemies`  
-**Asset menu:** `Assets > Create > Pixel Quest Maker > Enemy` (`EnemyAsset`, stored in `Assets/PixelQuest/Content/Enemies/`)  
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `PARTY & COMBAT` -> `Enemies`  
+**Asset menu:** `Assets > Create > Pixel Quest RPG Maker > Enemy` (`EnemyAsset`, stored in `Assets/PixelQuest/Content/Enemies/`)  
 **Wizard:** `+ New Enemy` in the Studio topbar (`NewEnemyWizard`)
 
 | Card / Field | Type | Purpose |

@@ -1,6 +1,6 @@
 # Start your own game
 
-Make your own game next to the sample with `Tools/Pixel Quest Maker/New Game...`. It gets its own folder, a small town to start in, and its own copies of the heroes, enemies, skills and items, so nothing you change touches the sample adventure.
+Make your own game next to the sample with `Tools/Pixel Quest RPG Maker/New Game...`. It gets its own folder, a small town to start in, and its own copies of the heroes, enemies, skills and items, so nothing you change touches the sample adventure.
 
 ## Prerequisites
 
@@ -9,7 +9,7 @@ Make your own game next to the sample with `Tools/Pixel Quest Maker/New Game...`
 
 ## Entry point and fields
 
-**Menu path:** `Tools/Pixel Quest Maker/New Game...`
+**Menu path:** `Tools/Pixel Quest RPG Maker/New Game...`
 
 | Field / Button | Purpose |
 |---|---|
@@ -28,7 +28,7 @@ Make your own game next to the sample with `Tools/Pixel Quest Maker/New Game...`
 
 ## Workflow
 
-1. Choose `Tools/Pixel Quest Maker/New Game...`, type a `Folder name` and click `Create`.
+1. Choose `Tools/Pixel Quest RPG Maker/New Game...`, type a `Folder name` and click `Create`.
 2. Quest Studio opens on the `Maps` page with `Starting Town` selected. Paint the town, resize it or add maps.
 3. Click `+ Quest Giver` in the Studio topbar to add your first quest and the person who gives it (see [NPCs](../studio/npcs.md#quest-giver-wizard)).
 4. Click `▶ Play Test`. The game starts in your town.

@@ -4,12 +4,12 @@ Assemble 1-to-4 enemy battle groups on the `Encounters` tab of Quest Studio with
 
 ## Prerequisites
 
-- `QuestDatabaseAsset` open in `Tools/Pixel Quest Maker/Quest Studio`.
+- `QuestDatabaseAsset` open in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 - Enemies created on the `Enemies` tab.
 
 ## Entry point and reference fields
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `ADVENTURE` -> `Encounters`  
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `ADVENTURE` -> `Encounters`  
 **Storage:** Inline `List<EncounterDef>` inside `QuestDatabaseAsset.Encounters`
 
 | Card / Field | Type | Purpose |

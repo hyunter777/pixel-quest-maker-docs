@@ -4,12 +4,12 @@ Configure global new-game defaults, party and level progression limits, the expe
 
 ## Prerequisites
 
-- `QuestDatabaseAsset` open in `Tools/Pixel Quest Maker/Quest Studio`.
+- `QuestDatabaseAsset` open in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 - At least one hero in `Heroes`, one walkable `MapEntry` in `Maps`, and valid starting items.
 
 ## Entry point and reference fields
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `SYSTEM` -> `Rules`  
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `SYSTEM` -> `Rules`  
 **Storage:** `QuestDatabaseAsset.Rules` (`RulesDef`)
 
 | Card | Fields | Defaults & Purpose |

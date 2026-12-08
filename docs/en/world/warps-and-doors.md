@@ -9,7 +9,7 @@ Connect maps with `WarpDef` cells, gate exits behind `DialogueCondition` checks 
 
 ## Entry point and warp fields
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `WORLD` -> `Maps` -> `Place` (`Warp`) / `Select`  
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `WORLD` -> `Maps` -> `Place` (`Warp`) / `Select`  
 **Core types:** `WarpDef`, `WorldRules.Step`, `WorldRules.WarpArrive`, `MoveOutcome.Warped`
 
 | Field | Type | Purpose |

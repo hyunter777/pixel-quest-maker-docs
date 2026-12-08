@@ -9,7 +9,7 @@ Configure weighted random encounters per map, step countdown intervals, and tall
 
 ## Entry point and encounter fields
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `WORLD` -> `Maps` -> `Map Settings` (`Steps between battles`, `Random battles`)  
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `WORLD` -> `Maps` -> `Map Settings` (`Steps between battles`, `Random battles`)  
 **Core API:** `MapDef.Encounters`, `EncounterEntry`, `WorldRules.DrawSteps`, `WorldRules.Step`
 
 | Field | Type | Purpose |

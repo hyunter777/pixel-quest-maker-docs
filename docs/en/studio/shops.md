@@ -4,12 +4,12 @@ Author merchant inventories on the `Shops` tab of Quest Studio, preview item ico
 
 ## Prerequisites
 
-- `QuestDatabaseAsset` open in `Tools/Pixel Quest Maker/Quest Studio`.
+- `QuestDatabaseAsset` open in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 - Items created on the `Items` tab with `Price > 0`.
 
 ## Entry point and reference fields
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `WORLD` -> `Shops`  
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `WORLD` -> `Shops`  
 **Storage:** Inline `List<ShopDef>` inside `QuestDatabaseAsset.Shops`
 
 | Card / Field | Type | Purpose |

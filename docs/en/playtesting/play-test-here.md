@@ -4,12 +4,12 @@ Start Play Mode on any walkable cell of any map with preset story flags, party l
 
 ## Prerequisites
 
-- `QuestDatabaseAsset` open on the `Maps` tab in `Tools/Pixel Quest Maker/Quest Studio`.
+- `QuestDatabaseAsset` open on the `Maps` tab in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 - Zero `ProblemSeverity.Error` validation issues in the database.
 
 ## Entry point and setup options
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `WORLD` -> `Maps` -> right-click any walkable cell -> `Play Test Here`  
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `WORLD` -> `Maps` -> right-click any walkable cell -> `Play Test Here`  
 **Code API:** `PlayTestSetup`, `PlayTestSetup.StoryPoints`, `PlayTestLauncher.LaunchHere`
 
 | Field / Preset | Type | Effect |

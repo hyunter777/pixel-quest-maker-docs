@@ -4,12 +4,12 @@ Author multi-page conversations and short cutscenes on the `Dialogues` tab of Qu
 
 ## Prerequisites
 
-- `QuestDatabaseAsset` open in `Tools/Pixel Quest Maker/Quest Studio`.
+- `QuestDatabaseAsset` open in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 - Quests, items, shops, encounters, or maps defined if referenced by `DialogueEffect` or `DialogueCondition`.
 
 ## Entry point and reference fields
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `WORLD` -> `Dialogues`  
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `WORLD` -> `Dialogues`  
 **Storage:** Inline `List<DialogueDef>` inside `QuestDatabaseAsset.Dialogues`
 
 | Card / Field | Type | Purpose |

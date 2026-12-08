@@ -1,16 +1,16 @@
-# Pixel Quest Maker — documentation outline
+# Pixel Quest RPG Maker — documentation outline
 
 English is the only published language for the first release. The source is arranged under `docs/en/`; additional locale folders can be enabled without changing the chapter model. This outline is completed before page authoring.
 
 ## Page contract
 
-Every guide states its purpose, prerequisites, relevant Unity menu (`Tools/Pixel Quest Maker/...`) or code entry point, a field or API table verified against source code, a practical workflow, validation checks, related pages and a figure slot. Screenshots use descriptive filenames, screen-specific captions and the asset manifest in `screenshots-needed.md`.
+Every guide states its purpose, prerequisites, relevant Unity menu (`Tools/Pixel Quest RPG Maker/...`) or code entry point, a field or API table verified against source code, a practical workflow, validation checks, related pages and a figure slot. Screenshots use descriptive filenames, screen-specific captions and the asset manifest in `screenshots-needed.md`.
 
 ## 1. Introduction
 
 | Page | Sections and coverage | Figure |
 |---|---|---|
-| `index.md` — Welcome | Product purpose; core authoring loop; `Tools/Pixel Quest Maker/Quest Studio`; `QuestDatabaseAsset`, `RulesDef`, `GameState`; documentation paths | `game-overview` |
+| `index.md` — Welcome | Product purpose; core authoring loop; `Tools/Pixel Quest RPG Maker/Quest Studio`; `QuestDatabaseAsset`, `RulesDef`, `GameState`; documentation paths | `game-overview` |
 | `introduction/features.md` — Feature overview | Turn-based party battle (`BattleRules`, 4 heroes vs 4 enemies, elements, foe scripts, burst gauge); tile exploration (`WorldRules`); dialogue and quests (`StoryRules`, `QuestRules`); Quest Studio 12 pages; `PlayTestLauncher`; `tools/Balance`; CC0 audio | `feature-map` |
 | `introduction/requirements.md` — Requirements | Unity `6000.0.47f1`; URP 2D (`com.unity.render-pipelines.universal` `17.0.4`); 2D feature (`com.unity.feature.2d` `2.0.1`); Input System (`com.unity.inputsystem` `1.14.0`); Unity Test Framework (`1.5.1`); `.NET 8` SDK for `tools/Balance` and `tools/CoreTests` | `project-requirements` |
 
@@ -18,9 +18,9 @@ Every guide states its purpose, prerequisites, relevant Unity menu (`Tools/Pixel
 
 | Page | Sections and coverage | Figure |
 |---|---|---|
-| `getting-started/installation.md` — Installation | Package files under `Assets/PixelQuest/`; `ArtImportRules` (`FilterMode.Point`, `32` PPU, `Uncompressed`); `Tools/Pixel Quest Maker/Rebuild Art Set`; `Tools/Pixel Quest Maker/Rebuild Scene`; `Assets/PixelQuest/Scenes/Quest.unity` | `package-manager` |
-| `getting-started/sample-game.md` — Sample game | 7 maps (`brookvale`, `old_mine`, `whisperwood`, `sandmere`, `dune_sea`, `frost_cavern`, `hollow_ruins`); 6 boss fights (`boss_ogre_chief`, `thornback_troll_fight`, `dune_wyrm_fight`, `frost_warden_fight`, `hollow_king_fight`, `ember_tyrant_fight`); 4 heroes, 4 jobs, 73 skills, 55 items, 28 enemies, 38 encounters, 17 quests, 103 dialogues, 20 NPCs, 2 shops; story joins; `Tools/Pixel Quest Maker/Rebuild Sample Content` | `sample-game` |
-| `getting-started/five-minute-tour.md` — Five-minute tour | Open `Tools/Pixel Quest Maker/Quest Studio`; inspect `Heroes`, `Maps`, and `Rules`; click `▶ Play Test`; title menu (`New Game`, `Continue`, `Load`, `Options`, `Quit`); movement (`WASD` / Arrows, `WalkStepSeconds = 8f / 60f`), confirm (`Z` / `Enter` / `Space`), cancel/menu (`X` / `Escape`) | `five-minute-tour` |
+| `getting-started/installation.md` — Installation | Package files under `Assets/PixelQuest/`; `ArtImportRules` (`FilterMode.Point`, `32` PPU, `Uncompressed`); `Tools/Pixel Quest RPG Maker/Rebuild Art Set`; `Tools/Pixel Quest RPG Maker/Rebuild Scene`; `Assets/PixelQuest/Scenes/Quest.unity` | `package-manager` |
+| `getting-started/sample-game.md` — Sample game | 7 maps (`brookvale`, `old_mine`, `whisperwood`, `sandmere`, `dune_sea`, `frost_cavern`, `hollow_ruins`); 6 boss fights (`boss_ogre_chief`, `thornback_troll_fight`, `dune_wyrm_fight`, `frost_warden_fight`, `hollow_king_fight`, `ember_tyrant_fight`); 4 heroes, 4 jobs, 73 skills, 55 items, 28 enemies, 38 encounters, 17 quests, 103 dialogues, 20 NPCs, 2 shops; story joins; `Tools/Pixel Quest RPG Maker/Rebuild Sample Content` | `sample-game` |
+| `getting-started/five-minute-tour.md` — Five-minute tour | Open `Tools/Pixel Quest RPG Maker/Quest Studio`; inspect `Heroes`, `Maps`, and `Rules`; click `▶ Play Test`; title menu (`New Game`, `Continue`, `Load`, `Options`, `Quit`); movement (`WASD` / Arrows, `WalkStepSeconds = 8f / 60f`), confirm (`Z` / `Enter` / `Space`), cancel/menu (`X` / `Escape`) | `five-minute-tour` |
 | `getting-started/first-quest.md` — First quest in ten minutes | Create enemy with `+ New Enemy` (`NewEnemyWizard`) and skill with `+ New Skill` (`NewSkillWizard`); add `QuestDef` (`Goal = DefeatEnemies`, `TargetId`, `Count`, `RewardGold`, `RewardExp`, `RewardItemId`); connect `DialogueDef` (`AcceptQuest`, `TurnInQuest`, `QuestStatusIs`) on `NpcDef.Dialogues`; run `Validate` and `▶ Battle Test` | `first-quest-wizard` |
 
 ## 3. Core concepts
@@ -35,7 +35,7 @@ Every guide states its purpose, prerequisites, relevant Unity menu (`Tools/Pixel
 
 | Page | Sections and coverage | Figure |
 |---|---|---|
-| `studio/index.md` — Quest Studio overview | `Tools/Pixel Quest Maker/Quest Studio` (`QuestStudioWindow`); topbar (`QuestDatabaseAsset` picker, `Validate`, `+ New Enemy`, `+ New Skill`, `▶ Battle Test`, `▶ Play Test`, status badge); 4 sidebar groups (`PARTY & COMBAT`, `WORLD`, `ADVENTURE`, `SYSTEM`); search (`ToolbarSearchField`), `+ New`, `Remove`, `Ping`, `Duplicate`, Undo/Redo, `PROBLEMS` panel | `studio-overview` |
+| `studio/index.md` — Quest Studio overview | `Tools/Pixel Quest RPG Maker/Quest Studio` (`QuestStudioWindow`); topbar (`QuestDatabaseAsset` picker, `Validate`, `+ New Enemy`, `+ New Skill`, `▶ Battle Test`, `▶ Play Test`, status badge); 4 sidebar groups (`PARTY & COMBAT`, `WORLD`, `ADVENTURE`, `SYSTEM`); search (`ToolbarSearchField`), `+ New`, `Remove`, `Ping`, `Duplicate`, Undo/Redo, `PROBLEMS` panel | `studio-overview` |
 | `studio/heroes.md` — Heroes | `Heroes` tab (`HeroAsset`, `HeroDef`); `Def.Id`, `Def.Name`, `Def.JobId`, `Def.ClassName`, `Def.BaseStats`, `Def.Growth` (`StatBlock`: `MaxHp`, `MaxMp`, `Atk`, `Def`, `Mag`, `Spd`), `Def.Skills` (`SkillLearn`: `SkillId`, `Level`), `Def.StartWeapon`, `Def.StartArmor`, `Def.StartAccessory`, `Sprite`, `SpriteFacesLeft`; `Burst Move` (`BurstSkillId`) | `studio-heroes` |
 | `studio/jobs.md` — Jobs | `Jobs` tab (`JobDef` inline in `QuestDatabaseAsset.Jobs`); `Id`, `Name`, `Description`, `StatBonus` (`StatBlock`), `Skills` (`SkillLearn`), `EquipTags`; matching `HeroDef.JobId` and `ItemDef.EquipTag`; job equipment rules | `studio-jobs` |
 | `studio/enemies.md` — Enemies | `Enemies` tab (`EnemyAsset`, `EnemyDef`); `Battle Look` pose strip (`Idle`, `Breath`, `Advance`, `Attack`, `Cast`, `Hurt`, `<id>_battle.png`), `▶ Battle Test`, `Id`, `Name`, `IsBoss`, `Stats`, `Exp`, `Gold`, `SkillIds`, `SkillChancePercent`, `Drops` (`DropDef`: `ItemId`, `ChancePercent`), `Immune` (`StatusKind`), `Sprite`, `SpriteFacesLeft`, `BattleScale`, `Used In`; `Elements and Evasion` (`Elements`, `Evade`, `EscapePercent`), `Battle Script` (`Actions`), `Boss Phases` (`Phases`) | `studio-enemies` |
@@ -97,7 +97,7 @@ Every guide states its purpose, prerequisites, relevant Unity menu (`Tools/Pixel
 
 | Page | Sections and coverage | Figure |
 |---|---|---|
-| `art-audio/replacing-sprites.md` — Replacing sprites | `ArtImportRules` (`Assets/PixelQuest/Art/`, `FilterMode.Point`, `32` PPU, `Uncompressed`, `SpriteMeshType.FullRect`, `BottomCenter` for `Units/` and `Props/`); walk sheets (`Art/Field/<id>_walk.png`, 4x5); battle sheets (`Art/Battle/<id>_battle.png`, 7 poses); `Art/Units/*.png`; `Art/Vfx/*.png`; `Tools/Pixel Quest Maker/Rebuild Art Set` | `art-sprites` |
+| `art-audio/replacing-sprites.md` — Replacing sprites | `ArtImportRules` (`Assets/PixelQuest/Art/`, `FilterMode.Point`, `32` PPU, `Uncompressed`, `SpriteMeshType.FullRect`, `BottomCenter` for `Units/` and `Props/`); walk sheets (`Art/Field/<id>_walk.png`, 4x5); battle sheets (`Art/Battle/<id>_battle.png`, 7 poses); `Art/Units/*.png`; `Art/Vfx/*.png`; `Tools/Pixel Quest RPG Maker/Rebuild Art Set` | `art-sprites` |
 | `art-audio/tilesets-per-look.md` — Tilesets per look | `QuestArtSet` and `QuestArtSet.LookArt` for 6 `MapLook` themes (`Village`, `Dungeon`, `Forest`, `Desert`, `Ice`, `Ruins`); outdoor and indoor fields (`Ground`, `PathBlob`, `PavingBlob`, `BrushBlob`, `WaterFrames`, `CliffBlob`, `Floor`, `WallBlob`, `WaterBlobFrames`, `OverlayBlob`, `OverlayLetter`); 47-tile blob sheets and 16-tile building sheets; `Props` mappings; `QuestSceneBuilder.BuildArtSet` | `art-tilesets` |
 | `art-audio/music-and-sounds.md` — Music and sounds | `QuestAudio` (`MusicVolume`, `SoundVolume`, `QuestAudio.Sfx`, `QuestAudio.Jingle`, `MusicOverride`, 40 ms cooldown); `Assets/PixelQuest/Audio/Bgm/` (13 tracks) and `Audio/Sfx/` (40 clips); `MapEntry.Music` vs `(from look)`; CC0 1.0 (SubspaceAudio, Kaino Audio Library) (`Assets/PixelQuest/Audio/SOURCES.md`, `Assets/PixelQuest/Third-Party Notices.txt`) | `art-audio` |
 
@@ -105,7 +105,7 @@ Every guide states its purpose, prerequisites, relevant Unity menu (`Tools/Pixel
 
 | Page | Sections and coverage | Figure |
 |---|---|---|
-| `reference/menus.md` — Menu reference | Unity menus under `Tools/Pixel Quest Maker/` (`Quest Studio`, `Rebuild Sample Content`, `Rebuild Art Set`, `Rebuild Scene`) and CreateAssetMenu entries (`Pixel Quest Maker/Quest Database`, `Hero`, `Enemy`, `Skill`, `Item`, `Art Set`); runtime title, field, shop, and battle menus | `ref-menus` |
+| `reference/menus.md` — Menu reference | Unity menus under `Tools/Pixel Quest RPG Maker/` (`Quest Studio`, `Rebuild Sample Content`, `Rebuild Art Set`, `Rebuild Scene`) and CreateAssetMenu entries (`Pixel Quest RPG Maker/Quest Database`, `Hero`, `Enemy`, `Skill`, `Item`, `Art Set`); runtime title, field, shop, and battle menus | `ref-menus` |
 | `reference/effects-and-conditions.md` — Effect and condition reference | Tables for `ConditionKind` (9), `EffectKind` (26), `StatusKind` (10), `Element` (6), `AiCondition`, `AiTarget`, `GateKind`, `Emote`, `SkillKind` (5), `ItemKind` (5), `TargetKind` (5), `QuestGoal` (3), `Stat` (6) with fields (`Arg`, `Amount`, `Status`, `X`, `Y`, `Facing`) | `ref-effects` |
 | `reference/faq.md` — FAQ | Single-player scope and turn-based design; Code vs Data separation; sample vs project-owned assets; CC0 audio rules; headless verification (`tools/CoreTests`, `tools/Balance`) | `ref-faq` |
 | `reference/troubleshooting.md` — Troubleshooting | `DatabaseValidator` and `QuestDatabaseAsset.Validate()` errors; missing `Quest.unity` or `QuestArtSet`; unwalkable warp/start cells; save `LoadError` cases (`Corrupt`, `WrongFormat`, `NewerVersion`, `MissingContent`); sprite import checks | `ref-troubleshooting` |

@@ -1,6 +1,6 @@
 # Changelog
 
-Release history for Pixel Quest Maker.
+Release history for Pixel Quest RPG Maker.
 
 ## Prerequisites
 
@@ -12,7 +12,7 @@ Release history for Pixel Quest Maker.
 
 ## Version 1.0.0
 
-First release of Pixel Quest Maker for Unity `6000.0.47f1` (URP 2D). It includes the pure C# `PixelQuest.Core` simulation, the `QuestStudioWindow` authoring environment, a complete sample RPG, and 65 EditMode tests. Measured on RTX 4080 SUPER at 1920x1080: average 161 fps with 165 Hz vsync.
+First release of Pixel Quest RPG Maker for Unity `6000.0.47f1` (URP 2D). It includes the pure C# `PixelQuest.Core` simulation, the `QuestStudioWindow` authoring environment, a complete sample RPG, and 65 EditMode tests. Measured on RTX 4080 SUPER at 1920x1080: average 161 fps with 165 Hz vsync.
 
 | Area | Release Highlights |
 |---|---|
@@ -28,13 +28,13 @@ First release of Pixel Quest Maker for Unity `6000.0.47f1` (URP 2D). It includes
 ## Workflow
 
 1. Check [Requirements](../introduction/requirements.md) and [Installation](../getting-started/installation.md) when setting up `1.0.0`.
-2. Run `Tools/Pixel Quest Maker/Quest Studio` and click `Validate` after importing.
+2. Run `Tools/Pixel Quest RPG Maker/Quest Studio` and click `Validate` after importing.
 
 ## Figure
 
-![Overview collage of Pixel Quest Maker 1.0.0 features.](../../assets/ref-changelog.png)
+![Overview collage of Pixel Quest RPG Maker 1.0.0 features.](../../assets/ref-changelog.png)
 
-Overview collage of Pixel Quest Maker `1.0.0` features.
+Overview collage of Pixel Quest RPG Maker `1.0.0` features.
 
 ## Check your result
 

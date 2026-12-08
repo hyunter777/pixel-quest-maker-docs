@@ -5,12 +5,12 @@ Replace hero, NPC, enemy, portrait, gimmick, and VFX sprites under `Assets/Pixel
 ## Prerequisites
 
 - Image assets exported as PNGs.
-- Access to `Tools/Pixel Quest Maker/Rebuild Art Set` and `Tools/Pixel Quest Maker/Quest Studio`.
+- Access to `Tools/Pixel Quest RPG Maker/Rebuild Art Set` and `Tools/Pixel Quest RPG Maker/Quest Studio`.
 
 ## Entry point and sprite sheet layout
 
 **Import postprocessor:** `ArtImportRules` (`Assets/PixelQuest/Editor/ArtImportRules.cs`)  
-**Rebuild menu:** `Tools/Pixel Quest Maker/Rebuild Art Set`
+**Rebuild menu:** `Tools/Pixel Quest RPG Maker/Rebuild Art Set`
 
 | Folder / File Pattern | Import Rules (`ArtImportRules`) | Sheet / Frame Layout |
 |---|---|---|
@@ -26,7 +26,7 @@ Replace hero, NPC, enemy, portrait, gimmick, and VFX sprites under `Assets/Pixel
 
 1. Export replacement PNGs matching the target `<id>_walk.png`, `<id>_battle.png`, or `<id>.png` naming convention under `Assets/PixelQuest/Art/`.
 2. Let `ArtImportRules` apply `FilterMode.Point`, `Uncompressed`, and `32` PPU automatically (or click `Apply Pixel Import (32 PPU, Point, Bottom-Center)` on a `HeroAsset` in Quest Studio).
-3. Run `Tools/Pixel Quest Maker/Rebuild Art Set` so `QuestArtSet` picks up all `_walk.png`, `_battle.png`, and `Vfx/*.png` strips.
+3. Run `Tools/Pixel Quest RPG Maker/Rebuild Art Set` so `QuestArtSet` picks up all `_walk.png`, `_battle.png`, and `Vfx/*.png` strips.
 4. Open `Heroes`, `Enemies`, `Skills`, or `NPCs` in Quest Studio to confirm the `Battle Look` pose strip, `Battle Effect` strip, or portrait updates cleanly.
 
 ## Figure

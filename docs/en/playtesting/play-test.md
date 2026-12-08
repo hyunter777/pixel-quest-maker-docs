@@ -4,7 +4,7 @@ Launch full-game or single-encounter Play Mode tests directly from the Quest Stu
 
 ## Prerequisites
 
-- `Assets/PixelQuest/Content/QuestDatabase.asset` open in `Tools/Pixel Quest Maker/Quest Studio`.
+- `Assets/PixelQuest/Content/QuestDatabase.asset` open in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 - `Assets/PixelQuest/Scenes/Quest.unity` present in the project.
 
 ## Entry point and request flow

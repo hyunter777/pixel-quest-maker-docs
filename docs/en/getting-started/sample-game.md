@@ -1,6 +1,6 @@
 # Sample game
 
-Pixel Quest Maker ships with a complete sample RPG spanning 7 maps, 6 boss fights (one an optional superboss after the ending), 17 quests, 4 playable heroes across 4 jobs, 73 skills, 55 items, 28 enemies, 38 encounters, 20 NPCs, 103 dialogues, and 2 shops.
+Pixel Quest RPG Maker ships with a complete sample RPG spanning 7 maps, 6 boss fights (one an optional superboss after the ending), 17 quests, 4 playable heroes across 4 jobs, 73 skills, 55 items, 28 enemies, 38 encounters, 20 NPCs, 103 dialogues, and 2 shops.
 
 ## Prerequisites
 
@@ -9,7 +9,7 @@ Pixel Quest Maker ships with a complete sample RPG spanning 7 maps, 6 boss fight
 
 ## Entry point and sample content inventory
 
-**Menu path:** `Tools/Pixel Quest Maker/Rebuild Sample Content`  
+**Menu path:** `Tools/Pixel Quest RPG Maker/Rebuild Sample Content`  
 **Source data:** `Assets/PixelQuest/Data/Editor/Content/SampleContentData.cs`
 
 | Category | Count | Sample IDs / Details |
@@ -42,10 +42,10 @@ A new game starts in Brookvale `(14, 9)` with two heroes (`knight` and `mage`), 
 
 ## Workflow
 
-1. Open `Tools/Pixel Quest Maker/Quest Studio` to inspect the populated `QuestDatabase.asset`.
+1. Open `Tools/Pixel Quest RPG Maker/Quest Studio` to inspect the populated `QuestDatabase.asset`.
 2. Switch to the `Maps` tab and select `brookvale`, `whisperwood`, `sandmere`, `dune_sea`, `frost_cavern`, or `hollow_ruins` to inspect warps, chests, NPCs, gimmicks, and encounter tables.
 3. Click `▶ Play Test` in the topbar to start from the title screen and choose `New Game`.
-4. If you overwrite sample assets and want to restore the baseline definitions, run `Tools/Pixel Quest Maker/Rebuild Sample Content` (existing GUIDs stay intact).
+4. If you overwrite sample assets and want to restore the baseline definitions, run `Tools/Pixel Quest RPG Maker/Rebuild Sample Content` (existing GUIDs stay intact).
 
 ## Figure
 

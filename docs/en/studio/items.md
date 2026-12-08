@@ -4,13 +4,13 @@ Author consumables, battle items, weapons, armor, accessories, and key items on 
 
 ## Prerequisites
 
-- `QuestDatabaseAsset` open in `Tools/Pixel Quest Maker/Quest Studio`.
+- `QuestDatabaseAsset` open in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 - Optional `JobDef.EquipTags` if restricting equipment to specific jobs.
 
 ## Entry point and reference fields
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `PARTY & COMBAT` -> `Items`  
-**Asset menu:** `Assets > Create > Pixel Quest Maker > Item` (`ItemAsset`, stored in `Assets/PixelQuest/Content/Items/`)
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `PARTY & COMBAT` -> `Items`  
+**Asset menu:** `Assets > Create > Pixel Quest RPG Maker > Item` (`ItemAsset`, stored in `Assets/PixelQuest/Content/Items/`)
 
 | Card / Field | Type | Purpose |
 |---|---|---|

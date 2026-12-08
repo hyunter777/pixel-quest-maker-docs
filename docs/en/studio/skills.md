@@ -4,13 +4,13 @@ Author physical, magic, heal, support, and revive skills on the `Skills` tab of 
 
 ## Prerequisites
 
-- `QuestDatabaseAsset` open in `Tools/Pixel Quest Maker/Quest Studio`.
+- `QuestDatabaseAsset` open in `Tools/Pixel Quest RPG Maker/Quest Studio`.
 - VFX strip textures under `Assets/PixelQuest/Art/Vfx/*.png`.
 
 ## Entry point and reference fields
 
-**Studio path:** `Tools/Pixel Quest Maker/Quest Studio` -> `PARTY & COMBAT` -> `Skills`  
-**Asset menu:** `Assets > Create > Pixel Quest Maker > Skill` (`SkillAsset`, stored in `Assets/PixelQuest/Content/Skills/`)  
+**Studio path:** `Tools/Pixel Quest RPG Maker/Quest Studio` -> `PARTY & COMBAT` -> `Skills`  
+**Asset menu:** `Assets > Create > Pixel Quest RPG Maker > Skill` (`SkillAsset`, stored in `Assets/PixelQuest/Content/Skills/`)  
 **Wizard:** `+ New Skill` in the Studio topbar (`NewSkillWizard`)
 
 | Field | Type | Purpose |
