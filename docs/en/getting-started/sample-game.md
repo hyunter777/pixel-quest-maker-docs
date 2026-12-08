@@ -20,9 +20,9 @@ Pixel Quest Maker ships with a complete sample RPG spanning 7 maps, 6 boss fight
 | Skills & Items | 73 / 55 | Hero, burst, and enemy skills; 15 consumables (including 3 element bombs, `smoke_ball`, `return_stone`, and `quiet_incense`), 13 weapons, 9 armors, 11 accessories, and 7 key items |
 | Enemies & Encounters | 28 / 38 | Region foes across forest, mine, desert, snow, and ruins, 5 boss foes, 2 rare foes (`gilded_slime`, `crystal_lizard`), and a `mimic` |
 | Quests | 17 | 5 main (`goblin_trouble`, `troll_road`, `sun_sigil`, `frost_sigil`, `hollow_crown`) and 12 side quests, including 2 quest chains with unique rewards (`forge_ore` -> `forge_steel` -> `forge_master` gives `dawnbreaker`; `lizard_hunt` -> `buried_blade` gives `flame_sword`) |
-| NPCs & Dialogues | 20 / 102 | Conditional rules (`elder` 7 rules, `smith` 13 rules, `seer` 10 rules), shops, inns (`innkeeper`, `oasis_keeper`, `hermit`), a dialogue portrait for every NPC |
+| NPCs & Dialogues | 20 / 103 | Conditional rules (`elder` 7 rules, `smith` 13 rules, `seer` 10 rules), shops, inns (`innkeeper`, `oasis_keeper`, `hermit`), a dialogue portrait for every NPC |
 | Shops | 2 | `smithy` (Brookvale) and `bazaar` (Sandmere) |
-| Chests & Events | 21 / 20 | 21 `ChestDef` placements (one a mimic) and 20 `MapEventDef` entries, including the Brookvale opening scene, the wishing well, levers, camp fires, and waystones |
+| Chests & Events | 21 / 21 | 21 `ChestDef` placements (one a mimic) and 21 `MapEventDef` entries, including the Brookvale opening scene, the wishing well, levers, camp fires, and waystones |
 | Gimmicks | 4 gates / 8 traps | A key door in Old Mine, two lever doors in Frost Cavern, a secret passage and traps in Hollow Ruins (see [Gimmicks and travel](../world/gimmicks-and-travel.md)) |
 
 ## Story start and party joins

@@ -20,7 +20,7 @@ Pixel Quest Maker provides turn-based party combat, grid-based tile exploration,
 | Story and quests | `StoryRules`, `QuestRules` | Conditional NPC rules, 9 `ConditionKind` checks, 26 `EffectKind` actions (including event cues such as `Fade`, `Emote`, and `Camera`), number variables, 3 `QuestGoal` types, quest chains, narrator lines, NPC dialogue portraits |
 | Quest Studio | `QuestStudioWindow` | 12 authoring tabs, live `Battle Look` and `Battle Effect` previews, visual map editor, `PROBLEMS` panel |
 | Play testing | `PlayTestLauncher` | `▶ Play Test`, `▶ Battle Test`, and `Play Test Here` right-click cell launch |
-| EditMode tests | `Assets/PixelQuest/Tests/EditMode/` | 48 tests (`DataTests`, `OptionsTests`, `PlayTestTests`, `StudioTests`) via Unity Test Runner |
+| EditMode tests | `Assets/PixelQuest/Tests/EditMode/` | 65 tests (`DataTests`, `ExtensionTests`, `GameStartTests`, `OptionsTests`, `PlayTestTests`, `StudioTests`) via Unity Test Runner |
 | Saves and options | `SaveService`, `GameSettings` | 3 save slots (`slot1`..`slot3`) plus an `Auto` slot, retry after defeat, atomic JSON writes, 9 player options, keyboard and gamepad rebinding |
 | Art and audio | `QuestArtSet`, `QuestAudio` | 6 `MapLook` tile themes, 40 SFX clips, 13 BGM tracks (all CC0 1.0) |
 
@@ -30,7 +30,7 @@ Pixel Quest Maker provides turn-based party combat, grid-based tile exploration,
 2. Inspect `Heroes`, `Jobs`, `Skills`, `Items`, `Enemies`, and `Encounters` to see how combat statistics and visuals connect.
 3. Inspect `Maps`, `NPCs`, `Dialogues`, `Shops`, `Quests`, and `Rules` to trace the 7-map sample adventure.
 4. Click `▶ Play Test` in the Studio topbar to test the full flow inside `Assets/PixelQuest/Scenes/Quest.unity`.
-5. Open `Window > General > Test Runner` (`EditMode`) and click `Run All` to verify all 48 tests under `Assets/PixelQuest/Tests/EditMode/`.
+5. Open `Window > General > Test Runner` (`EditMode`) and click `Run All` to verify all 65 tests under `Assets/PixelQuest/Tests/EditMode/`.
 
 ## Figure
 

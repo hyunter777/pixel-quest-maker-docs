@@ -12,7 +12,7 @@ Release history for Pixel Quest Maker.
 
 ## Version 1.0.0
 
-First release of Pixel Quest Maker for Unity `6000.0.47f1` (URP 2D). It includes the pure C# `PixelQuest.Core` simulation, the `QuestStudioWindow` authoring environment, a complete sample RPG, and 48 EditMode tests. Measured on RTX 4080 SUPER at 1920x1080: average 161 fps with 165 Hz vsync.
+First release of Pixel Quest Maker for Unity `6000.0.47f1` (URP 2D). It includes the pure C# `PixelQuest.Core` simulation, the `QuestStudioWindow` authoring environment, a complete sample RPG, and 65 EditMode tests. Measured on RTX 4080 SUPER at 1920x1080: average 161 fps with 165 Hz vsync.
 
 | Area | Release Highlights |
 |---|---|
@@ -22,7 +22,7 @@ First release of Pixel Quest Maker for Unity `6000.0.47f1` (URP 2D). It includes
 | World & Story | 7 maps across 6 looks (`Village`, `Dungeon`, `Forest`, `Desert`, `Ice`, `Ruins`); warps and locked doors; levers and doors, key doors, secret passages, and traps; camp fires; waystones with a region map; running and `Always Run`; wandering NPCs; dialogue with event cues (`Wait`, `Fade`, `Shake`, `Emote`, `MoveNpc`, `Camera`, `Sound`, `Music`), narrator lines, and NPC dialogue portraits; arrival events and an opening scene; number variables; field skills; heroes who join on the way; quest chains; ending screen (`RulesDef.EndFlag`) |
 | Sample content | 4 heroes, 73 skills, 55 items (including 11 accessories), 28 enemies, 38 encounters, 17 quests, 103 dialogues, 20 NPCs, 2 shops, 3 inns, 21 chests, and 21 map events |
 | Quest Studio | 12-tab UI Toolkit editor (`Heroes`, `Jobs`, `Enemies`, `Skills`, `Items`, `Maps`, `NPCs`, `Dialogues`, `Shops`, `Encounters`, `Quests`, `Rules`), `New Game...` menu, `+ New Enemy`, `+ New Skill` and `+ Quest Giver` wizards, live pose/VFX/lineup previews, grid map editor with gimmick placements, `PROBLEMS` validation panel |
-| Playtesting & Tests | `▶ Play Test`, `▶ Battle Test`, `Play Test Here` with 6 story presets, 48 Unity EditMode tests in `Assets/PixelQuest/Tests/EditMode/` (`DataTests`, `OptionsTests`, `PlayTestTests`, `StudioTests`), and the headless core suite in `tools/CoreTests` |
+| Playtesting & Tests | `▶ Play Test`, `▶ Battle Test`, `Play Test Here` with 6 story presets, 65 Unity EditMode tests in `Assets/PixelQuest/Tests/EditMode/` (`DataTests`, `ExtensionTests`, `GameStartTests`, `OptionsTests`, `PlayTestTests`, `StudioTests`), and the headless core suite in `tools/CoreTests` |
 | Saves, Options & Audio | 3 player save slots (`slot1`..`slot3`) and an `Auto` slot written on each map arrival, `QuickSave` (`<Keyboard>/f5`) and `QuickLoad` (`<Keyboard>/f9`), 9 player options (`Music Volume`, `Sound Volume`, `Text Speed`, `Battle Speed`, `Always Run`, `Screen Shake`, `Fullscreen`, `Controls`, `Reset Defaults`) with keyboard and gamepad rebinding, shop quantity picker, 40 SFX + 13 BGM (CC0 1.0 works and 5 jingles) |
 
 ## Workflow

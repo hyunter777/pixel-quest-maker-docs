@@ -17,7 +17,7 @@ Answers to common questions about Pixel Quest Maker scope, data ownership, audio
 | Authoring without code edits | Heroes, jobs, skills, items, enemies (including battle scripts and boss phases), encounters, maps (including gimmicks and travel points), NPCs, dialogues, shops, quests, and rules are all authored as data in `QuestDatabaseAsset` via Quest Studio |
 | Updating sample vs project content | `Tools/Pixel Quest Maker/Rebuild Sample Content` updates sample assets in place while keeping GUIDs; create new assets in your own `Content/` folders to keep custom games separate |
 | Audio and art rules | Bundled audio uses CC0 1.0 works (OpenGameArt, SubspaceAudio; Kaino Audio Library); sources are listed in `Assets/PixelQuest/Audio/SOURCES.md` |
-| EditMode verification | Run the 48 EditMode tests under `Assets/PixelQuest/Tests/EditMode/` (`DataTests`, `OptionsTests`, `PlayTestTests`, `StudioTests`) via `Window > General > Test Runner` |
+| EditMode verification | Run the 65 EditMode tests under `Assets/PixelQuest/Tests/EditMode/` (`DataTests`, `ExtensionTests`, `GameStartTests`, `OptionsTests`, `PlayTestTests`, `StudioTests`) via `Window > General > Test Runner` |
 | Headless core tests | `tools/CoreTests` runs the pure C# core suite with `cd tools/CoreTests && dotnet test`: battle rules, gimmicks, region layout, and a full sample playthrough |
 | Live Play Test editing | Edits made in Quest Studio during `▶ Play Test` fire `QuestDatabaseAsset.Changed`, updating runtime definitions without losing `GameState` |
 

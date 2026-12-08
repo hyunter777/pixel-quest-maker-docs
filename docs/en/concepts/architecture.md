@@ -36,7 +36,7 @@ Diagram of `Core <- Data <- Presentation <- Data.Editor <- Editor` dependencies.
 
 ## Check your result
 
-Open `Window > General > Test Runner` (`EditMode`) and run all 48 tests under `Assets/PixelQuest/Tests/EditMode/` to verify `PixelQuest.Core` rules, data validation, options, and Studio utilities.
+Open `Window > General > Test Runner` (`EditMode`) and run all 65 tests under `Assets/PixelQuest/Tests/EditMode/` to verify `PixelQuest.Core` rules, data validation, options, and Studio utilities.
 
 ## Related pages
 
