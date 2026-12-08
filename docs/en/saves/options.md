@@ -32,7 +32,7 @@ Configure the nine player options and device-isolated keyboard and gamepad contr
 
 ## Running
 
-Hold `Shift` or `Cancel` while walking on the field to run (about `0.085` s per cell instead of `0.15` s). On the keyboard `X` is both `Cancel` and `Menu`, so pressing it from a standstill opens the field menu; `Shift` runs without that. With `Always Run` set to `On` this is inverted: the party runs by default and holding `Shift` or `Cancel` walks.
+Hold `Shift` or `Cancel` while walking on the field to run (about `0.09` s per cell instead of `0.13` s). On the keyboard `X` is both `Cancel` and `Menu`, so pressing it from a standstill opens the field menu; `Shift` runs without that. With `Always Run` set to `On` this is inverted: the party runs by default and holding `Shift` or `Cancel` walks.
 
 ## Fixed keys
 

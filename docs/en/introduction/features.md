@@ -16,13 +16,13 @@ Pixel Quest Maker provides turn-based party combat, grid-based tile exploration,
 | Party combat | `BattleRules` | Up to 4 heroes vs 4 enemies, speed turn order with a turn order strip, 6 `CommandKind` actions (including `Burst`), 10 `StatusKind` effects, 6 elements with weak points, accuracy and evasion, preemptive strikes and ambushes, auto battle |
 | Foe behavior | `EnemyDef.Actions`, `EnemyDef.Phases` | Ordered battle script rules, boss phases at HP thresholds, charged moves announced one round ahead, rare foes that run away |
 | Growth and gear | `PartyRules`, `JobDef`, `ItemDef` | Job equipment rules, 8 skills per job in the sample, curved experience (`ExpCurve`), burst moves, equipment effects (element attack and guard, status immunity, regen, status on hit, crit, evade, and flee bonuses) |
-| World exploration | `WorldRules` | Step movement (`WalkStepSeconds = 0.15f`) and running, `WarpDef` transitions, `ChestDef` pickups, `MapEventDef` step, confirm, and arrival triggers, levers and doors, key doors, secret passages, traps, mimic chests, camp fires, waystones with a region map, wandering NPCs, encounter wards |
+| World exploration | `WorldRules` | Step movement (`WalkStepSeconds = 8f / 60f`) and running, `WarpDef` transitions, `ChestDef` pickups, `MapEventDef` step, confirm, and arrival triggers, levers and doors, key doors, secret passages, traps, mimic chests, camp fires, waystones with a region map, wandering NPCs, encounter wards |
 | Story and quests | `StoryRules`, `QuestRules` | Conditional NPC rules, 9 `ConditionKind` checks, 26 `EffectKind` actions (including event cues such as `Fade`, `Emote`, and `Camera`), number variables, 3 `QuestGoal` types, quest chains, narrator lines, NPC dialogue portraits |
 | Quest Studio | `QuestStudioWindow` | 12 authoring tabs, live `Battle Look` and `Battle Effect` previews, visual map editor, `PROBLEMS` panel |
 | Play testing | `PlayTestLauncher` | `▶ Play Test`, `▶ Battle Test`, and `Play Test Here` right-click cell launch |
 | EditMode tests | `Assets/PixelQuest/Tests/EditMode/` | 48 tests (`DataTests`, `OptionsTests`, `PlayTestTests`, `StudioTests`) via Unity Test Runner |
 | Saves and options | `SaveService`, `GameSettings` | 3 save slots (`slot1`..`slot3`) plus an `Auto` slot, retry after defeat, atomic JSON writes, 9 player options, keyboard and gamepad rebinding |
-| Art and audio | `QuestArtSet`, `QuestAudio` | 6 `MapLook` tile themes, 40 SFX clips, 13 BGM tracks (CC0 1.0 works and 5 jingles) |
+| Art and audio | `QuestArtSet`, `QuestAudio` | 6 `MapLook` tile themes, 40 SFX clips, 13 BGM tracks (all CC0 1.0) |
 
 ## Workflow
 
